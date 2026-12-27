@@ -1,0 +1,302 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global safety net — deny everything by default
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // ---------- Core Primitives ----------
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isBootstrappedAdmin() {
+      return isVerified() && request.auth.token.email == 'directionbandar@gmail.com';
+    }
+
+    function isAdmin() {
+      return isVerified() && (
+        isBootstrappedAdmin() ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function hasUserDoc() {
+      return isSignedIn() && exists(/databases/$(database)/documents/users/$(request.auth.uid));
+    }
+
+    function myUserDoc() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+    }
+
+    function isDeptStaffOf(deptId) {
+      return isVerified() && hasUserDoc() &&
+        myUserDoc().role in ['department_head', 'department_officer', 'field_crew'] &&
+        myUserDoc().departmentId == deptId;
+    }
+
+    function isValidDeptId(deptId) {
+      return deptId in [
+        'water', 'roads', 'electricity', 'sanitation',
+        'health', 'fire', 'police', 'environment', 'animal_welfare'
+      ];
+    }
+
+    function isValidUserProfile(data) {
+      return data.keys().hasAll([
+          'uid', 'fullName', 'email', 'role', 'departmentId',
+          'authProvider', 'emailVerified', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'uid', 'fullName', 'email', 'role', 'departmentId',
+          'authProvider', 'emailVerified', 'createdAt', 'updatedAt'
+        ]) &&
+        data.uid is string && data.uid.size() >= 1 && data.uid.size() <= 128 && data.uid.matches('^[a-zA-Z0-9_\\-]+$') &&
+        data.fullName is string && data.fullName.size() >= 1 && data.fullName.size() <= 120 &&
+        data.email is string && data.email.size() >= 5 && data.email.size() <= 180 &&
+        data.role in ['citizen', 'field_crew', 'department_officer', 'department_head', 'city_commissioner', 'admin', 'developer'] &&
+        data.departmentId in ['none', 'water', 'roads', 'electricity', 'sanitation', 'health', 'fire', 'police', 'environment', 'animal_welfare'] &&
+        data.authProvider in ['google', 'demo_seed'] &&
+        data.emailVerified is bool &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidIncident(data) {
+      return data.keys().hasAll([
+          'ticketCode', 'title', 'description', 'departmentId', 'zone', 'address',
+          'lat', 'lng', 'priorityScore', 'effortScore', 'priorityLevel', 'status',
+          'lifeThreatening', 'citizenConfirmed', 'sensorConfirmed', 'hasPhotoProof',
+          'reporterId', 'reporterName', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'ticketCode', 'title', 'description', 'departmentId', 'zone', 'address',
+          'lat', 'lng', 'priorityScore', 'effortScore', 'priorityLevel', 'status',
+          'lifeThreatening', 'citizenConfirmed', 'sensorConfirmed', 'hasPhotoProof',
+          'reporterId', 'reporterName', 'createdAt', 'updatedAt'
+        ]) &&
+        data.ticketCode is string && data.ticketCode.size() >= 3 && data.ticketCode.size() <= 40 && data.ticketCode.matches('^[a-zA-Z0-9_\\-]+$') &&
+        data.title is string && data.title.size() >= 3 && data.title.size() <= 160 &&
+        data.description is string && data.description.size() >= 5 && data.description.size() <= 2000 &&
+        isValidDeptId(data.departmentId) &&
+        data.zone is string && data.zone.size() >= 1 && data.zone.size() <= 80 &&
+        data.address is string && data.address.size() >= 1 && data.address.size() <= 240 &&
+        data.lat is number && data.lat >= -90 && data.lat <= 90 &&
+        data.lng is number && data.lng >= -180 && data.lng <= 180 &&
+        data.priorityScore is number && data.priorityScore >= 0 && data.priorityScore <= 100 &&
+        data.effortScore is number && data.effortScore >= 0 && data.effortScore <= 100 &&
+        data.priorityLevel in ['Critical', 'High', 'Medium', 'Low'] &&
+        data.status in ['reported', 'triaged', 'assigned', 'in_progress', 'awaiting_verification', 'closed', 'reopened', 'emergency_bypass'] &&
+        data.lifeThreatening is bool &&
+        data.citizenConfirmed is bool &&
+        data.sensorConfirmed is bool &&
+        data.hasPhotoProof is bool &&
+        data.reporterId is string && data.reporterId.size() >= 1 && data.reporterId.size() <= 128 && data.reporterId.matches('^[a-zA-Z0-9_\\-]+$') &&
+        data.reporterName is string && data.reporterName.size() >= 1 && data.reporterName.size() <= 120 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidWatchlistRecord(data) {
+      return data.keys().hasAll([
+          'caseCode', 'aliasName', 'offenseCategory', 'riskLevel', 'status',
+          'lastSeenZone', 'assignedUnit', 'notes', 'createdAt'
+        ]) &&
+        data.keys().hasOnly([
+          'caseCode', 'aliasName', 'offenseCategory', 'riskLevel', 'status',
+          'lastSeenZone', 'assignedUnit', 'notes', 'createdAt'
+        ]) &&
+        data.caseCode is string && data.caseCode.size() >= 3 && data.caseCode.size() <= 40 && data.caseCode.matches('^[a-zA-Z0-9_\\-]+$') &&
+        data.aliasName is string && data.aliasName.size() >= 2 && data.aliasName.size() <= 120 &&
+        data.offenseCategory is string && data.offenseCategory.size() >= 2 && data.offenseCategory.size() <= 140 &&
+        data.riskLevel in ['High', 'Medium', 'Low'] &&
+        data.status in ['Wanted', 'Under Watch', 'Detained'] &&
+        data.lastSeenZone is string && data.lastSeenZone.size() >= 1 && data.lastSeenZone.size() <= 80 &&
+        data.assignedUnit is string && data.assignedUnit.size() >= 1 && data.assignedUnit.size() <= 120 &&
+        data.notes is string && data.notes.size() >= 1 && data.notes.size() <= 600 &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidConversation(data) {
+      return data.keys().hasAll([
+          'ownerId', 'agentId', 'userMessage', 'agentReply', 'engine', 'outOfScope', 'createdAt'
+        ]) &&
+        data.keys().hasOnly([
+          'ownerId', 'agentId', 'userMessage', 'agentReply', 'engine', 'outOfScope', 'createdAt'
+        ]) &&
+        data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128 && data.ownerId.matches('^[a-zA-Z0-9_\\-]+$') &&
+        data.agentId is string && data.agentId.size() >= 1 && data.agentId.size() <= 40 && data.agentId.matches('^[a-zA-Z0-9_\\-]+$') &&
+        data.userMessage is string && data.userMessage.size() >= 1 && data.userMessage.size() <= 1000 &&
+        data.agentReply is string && data.agentReply.size() >= 1 && data.agentReply.size() <= 2500 &&
+        data.engine is string && data.engine.size() >= 1 && data.engine.size() <= 80 &&
+        data.outOfScope is bool &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidAuditLog(data) {
+      return data.keys().hasAll(['actorId', 'role', 'action', 'target', 'outcome', 'createdAt']) &&
+        data.keys().hasOnly(['actorId', 'role', 'action', 'target', 'outcome', 'createdAt']) &&
+        data.actorId is string && data.actorId.size() >= 1 && data.actorId.size() <= 128 && data.actorId.matches('^[a-zA-Z0-9_\\-]+$') &&
+        data.role is string && data.role.size() >= 1 && data.role.size() <= 40 &&
+        data.action is string && data.action.size() >= 1 && data.action.size() <= 240 &&
+        data.target is string && data.target.size() >= 1 && data.target.size() <= 80 &&
+        data.outcome in ['Approved', 'Blocked', 'Updated', 'Merged', 'Closed', 'Escalated'] &&
+        data.createdAt is timestamp;
+    }
+
+    // ---------- Connection Probe ----------
+    match /test/connection {
+      allow get: if true;
+      allow list, write: if false;
+    }
+
+    // ---------- Admins Allowlist ----------
+    match /admins/{userId} {
+      allow get: if isValidId(userId) && (isAdmin() || (isVerified() && request.auth.uid == userId));
+      allow list: if isAdmin();
+      allow create, update, delete: if isValidId(userId) && isAdmin();
+    }
+
+    // ---------- User Profiles (Strict PII Isolation & Anti-Escalation) ----------
+    match /users/{userId} {
+      allow get: if isValidId(userId) && isSignedIn() && (request.auth.uid == userId || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isValidId(userId) && isVerified() &&
+        isValidUserProfile(incoming()) &&
+        incoming().uid == userId &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time && (
+          isAdmin() || (
+            request.auth.uid == userId &&
+            incoming().email == request.auth.token.email &&
+            incoming().role == 'citizen' &&
+            incoming().departmentId == 'none' &&
+            incoming().authProvider == 'google'
+          )
+        );
+      allow update: if isValidId(userId) && isVerified() &&
+        isValidUserProfile(incoming()) &&
+        incoming().uid == existing().uid &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time && (
+          isAdmin() || (
+            request.auth.uid == userId &&
+            incoming().diff(existing()).affectedKeys().hasOnly(['fullName', 'updatedAt'])
+          )
+        );
+      allow delete: if isValidId(userId) && isAdmin();
+    }
+
+    // ---------- Incidents (STRICT Per-Department & Per-Citizen Isolation) ----------
+    match /incidents/{incidentId} {
+      allow get: if isValidId(incidentId) && isSignedIn() && (
+        isAdmin() ||
+        existing().reporterId == request.auth.uid ||
+        isDeptStaffOf(existing().departmentId)
+      );
+      allow list: if isSignedIn() && (
+        isAdmin() ||
+        resource.data.reporterId == request.auth.uid ||
+        (hasUserDoc() &&
+          myUserDoc().role in ['department_head', 'department_officer', 'field_crew'] &&
+          resource.data.departmentId == myUserDoc().departmentId)
+      );
+      allow create: if isValidId(incidentId) && isVerified() &&
+        isValidIncident(incoming()) &&
+        incoming().reporterId == request.auth.uid &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time &&
+        incoming().status in ['reported', 'triaged', 'emergency_bypass'] &&
+        incoming().citizenConfirmed == false &&
+        incoming().sensorConfirmed == false;
+      allow update: if isValidId(incidentId) && isVerified() &&
+        isValidIncident(incoming()) &&
+        incoming().reporterId == existing().reporterId &&
+        incoming().departmentId == existing().departmentId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time && (
+          isAdmin() || (
+            existing().status != 'closed' && (
+              // Tier 1: Owning department staff updating status/proof/sensor checks
+              (isDeptStaffOf(existing().departmentId) &&
+                incoming().diff(existing()).affectedKeys().hasOnly([
+                  'status', 'hasPhotoProof', 'sensorConfirmed', 'updatedAt'
+                ]) &&
+                (incoming().status != 'closed' ||
+                  (incoming().hasPhotoProof == true &&
+                    (incoming().citizenConfirmed == true || incoming().sensorConfirmed == true)))
+              ) ||
+              // Tier 2: Original citizen confirming fix or reopening
+              (existing().reporterId == request.auth.uid &&
+                incoming().diff(existing()).affectedKeys().hasOnly([
+                  'citizenConfirmed', 'status', 'updatedAt'
+                ]) &&
+                incoming().status in ['awaiting_verification', 'reopened', existing().status]
+              )
+            )
+          )
+        );
+      allow delete: if isValidId(incidentId) && isAdmin();
+    }
+
+    // ---------- Police Watchlist (Restricted strictly to Police Dept & Admins) ----------
+    match /policeWatchlist/{recordId} {
+      allow get: if isValidId(recordId) && (isAdmin() || isDeptStaffOf('police'));
+      allow list: if isAdmin() || isDeptStaffOf('police');
+      allow create: if isValidId(recordId) && isAdmin() &&
+        isValidWatchlistRecord(incoming()) &&
+        incoming().createdAt == request.time;
+      allow update: if isValidId(recordId) && isAdmin() &&
+        isValidWatchlistRecord(incoming()) &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'aliasName', 'offenseCategory', 'riskLevel', 'status', 'lastSeenZone', 'assignedUnit', 'notes'
+        ]);
+      allow delete: if isValidId(recordId) && isAdmin();
+    }
+
+    // ---------- AI Conversations (Strictly private per owner) ----------
+    match /aiConversations/{conversationId} {
+      allow get: if isValidId(conversationId) && isSignedIn() && (
+        isAdmin() || existing().ownerId == request.auth.uid
+      );
+      allow list: if isSignedIn() && (
+        isAdmin() || resource.data.ownerId == request.auth.uid
+      );
+      allow create: if isValidId(conversationId) && isVerified() &&
+        isValidConversation(incoming()) &&
+        incoming().ownerId == request.auth.uid &&
+        incoming().createdAt == request.time;
+      allow update, delete: if isValidId(conversationId) && isAdmin();
+    }
+
+    // ---------- Audit Logs (Append-only) ----------
+    match /auditLogs/{logId} {
+      allow get, list: if isAdmin();
+      allow create: if isValidId(logId) && isVerified() &&
+        isValidAuditLog(incoming()) &&
+        incoming().actorId == request.auth.uid &&
+        incoming().createdAt == request.time;
+      allow update, delete: if false;
+    }
+  }
+}

@@ -1,0 +1,3097 @@
+{
+  "users": [
+    {
+      "id": "usr_citizen",
+      "fullName": "Aarav Sharma",
+      "email": "citizen.demo@gmail.com",
+      "passwordHash": "1f69bbe70d82f3714e141fc6730e3e1954c0a738854ca30f7390058d25d853fa94b992517b95168e6eef944dc1433dc87708cc9d56ecc2c4053e6dff2d3653cd",
+      "passwordSalt": "3176baac7cfc6a9ea38034a909f79586",
+      "role": "citizen",
+      "ward": "Ward 04",
+      "emailVerified": true,
+      "createdAt": "2026-12-01T08:00:00.000Z",
+      "lastLoginAt": "2026-12-26T16:11:37.317Z"
+    },
+    {
+      "id": "usr_crew",
+      "fullName": "Vikram Patel",
+      "email": "crew.demo@gmail.com",
+      "passwordHash": "1f69bbe70d82f3714e141fc6730e3e1954c0a738854ca30f7390058d25d853fa94b992517b95168e6eef944dc1433dc87708cc9d56ecc2c4053e6dff2d3653cd",
+      "passwordSalt": "3176baac7cfc6a9ea38034a909f79586",
+      "role": "field_crew",
+      "departmentId": "water",
+      "ward": "Ward 04",
+      "emailVerified": true,
+      "createdAt": "2026-12-01T08:05:00.000Z"
+    },
+    {
+      "id": "usr_officer",
+      "fullName": "Meera Nair",
+      "email": "officer.water@gmail.com",
+      "passwordHash": "1f69bbe70d82f3714e141fc6730e3e1954c0a738854ca30f7390058d25d853fa94b992517b95168e6eef944dc1433dc87708cc9d56ecc2c4053e6dff2d3653cd",
+      "passwordSalt": "3176baac7cfc6a9ea38034a909f79586",
+      "role": "department_officer",
+      "departmentId": "water",
+      "ward": "Ward 01",
+      "emailVerified": true,
+      "createdAt": "2026-12-01T08:10:00.000Z"
+    },
+    {
+      "id": "usr_head",
+      "fullName": "Rajesh Verma",
+      "email": "head.water@gmail.com",
+      "passwordHash": "1f69bbe70d82f3714e141fc6730e3e1954c0a738854ca30f7390058d25d853fa94b992517b95168e6eef944dc1433dc87708cc9d56ecc2c4053e6dff2d3653cd",
+      "passwordSalt": "3176baac7cfc6a9ea38034a909f79586",
+      "role": "department_head",
+      "departmentId": "water",
+      "ward": "Ward 01",
+      "emailVerified": true,
+      "createdAt": "2026-12-01T08:15:00.000Z"
+    },
+    {
+      "id": "usr_commissioner",
+      "fullName": "Dr. Kavita Rao",
+      "email": "commissioner.demo@gmail.com",
+      "passwordHash": "1f69bbe70d82f3714e141fc6730e3e1954c0a738854ca30f7390058d25d853fa94b992517b95168e6eef944dc1433dc87708cc9d56ecc2c4053e6dff2d3653cd",
+      "passwordSalt": "3176baac7cfc6a9ea38034a909f79586",
+      "role": "city_commissioner",
+      "ward": "Citywide",
+      "emailVerified": true,
+      "createdAt": "2026-12-01T08:20:00.000Z"
+    },
+    {
+      "id": "usr_admin",
+      "fullName": "Keshav Singh Tomar",
+      "email": "admin.nagarsetu@gmail.com",
+      "passwordHash": "1f69bbe70d82f3714e141fc6730e3e1954c0a738854ca30f7390058d25d853fa94b992517b95168e6eef944dc1433dc87708cc9d56ecc2c4053e6dff2d3653cd",
+      "passwordSalt": "3176baac7cfc6a9ea38034a909f79586",
+      "role": "admin",
+      "ward": "Citywide",
+      "emailVerified": true,
+      "createdAt": "2026-12-01T08:25:00.000Z"
+    },
+    {
+      "id": "usr_dept_water",
+      "fullName": "Water & Drainage Dept",
+      "email": "water.dept@gmail.com",
+      "passwordHash": "d6185fbb84d230f9f7b5c16e28d411b784314223337093e9ab4b1aae8d4eac9bf7b9cf7dac25fe83089dd198c734ad2deb358c9b6a02765e477e3fe1b063476a",
+      "passwordSalt": "e15c1aae4ae6f44db12c3a7e0359718e",
+      "role": "department_head",
+      "departmentId": "water",
+      "ward": "Citywide",
+      "emailVerified": true,
+      "createdAt": "2026-12-23T13:44:11.947Z",
+      "lastLoginAt": "2026-12-25T18:33:42.041Z"
+    },
+    {
+      "id": "usr_dept_roads",
+      "fullName": "Roads & Traffic Dept",
+      "email": "roads.dept@gmail.com",
+      "passwordHash": "d6185fbb84d230f9f7b5c16e28d411b784314223337093e9ab4b1aae8d4eac9bf7b9cf7dac25fe83089dd198c734ad2deb358c9b6a02765e477e3fe1b063476a",
+      "passwordSalt": "e15c1aae4ae6f44db12c3a7e0359718e",
+      "role": "department_head",
+      "departmentId": "roads",
+      "ward": "Citywide",
+      "emailVerified": true,
+      "createdAt": "2026-12-23T13:44:11.947Z",
+      "lastLoginAt": "2026-12-25T18:33:42.106Z"
+    },
+    {
+      "id": "usr_dept_electricity",
+      "fullName": "Electricity & Streetlights Dept",
+      "email": "electricity.dept@gmail.com",
+      "passwordHash": "d6185fbb84d230f9f7b5c16e28d411b784314223337093e9ab4b1aae8d4eac9bf7b9cf7dac25fe83089dd198c734ad2deb358c9b6a02765e477e3fe1b063476a",
+      "passwordSalt": "e15c1aae4ae6f44db12c3a7e0359718e",
+      "role": "department_head",
+      "departmentId": "electricity",
+      "ward": "Citywide",
+      "emailVerified": true,
+      "createdAt": "2026-12-23T13:44:11.947Z"
+    },
+    {
+      "id": "usr_dept_sanitation",
+      "fullName": "Sanitation & Garbage Dept",
+      "email": "sanitation.dept@gmail.com",
+      "passwordHash": "d6185fbb84d230f9f7b5c16e28d411b784314223337093e9ab4b1aae8d4eac9bf7b9cf7dac25fe83089dd198c734ad2deb358c9b6a02765e477e3fe1b063476a",
+      "passwordSalt": "e15c1aae4ae6f44db12c3a7e0359718e",
+      "role": "department_head",
+      "departmentId": "sanitation",
+      "ward": "Citywide",
+      "emailVerified": true,
+      "createdAt": "2026-12-23T13:44:11.947Z"
+    },
+    {
+      "id": "usr_dept_fire",
+      "fullName": "Fire & Rescue Dept",
+      "email": "fire.dept@gmail.com",
+      "passwordHash": "d6185fbb84d230f9f7b5c16e28d411b784314223337093e9ab4b1aae8d4eac9bf7b9cf7dac25fe83089dd198c734ad2deb358c9b6a02765e477e3fe1b063476a",
+      "passwordSalt": "e15c1aae4ae6f44db12c3a7e0359718e",
+      "role": "department_head",
+      "departmentId": "fire",
+      "ward": "Citywide",
+      "emailVerified": true,
+      "createdAt": "2026-12-23T13:44:11.947Z",
+      "lastLoginAt": "2026-12-25T18:33:41.977Z"
+    },
+    {
+      "id": "usr_dept_health",
+      "fullName": "Public Health Dept",
+      "email": "health.dept@gmail.com",
+      "passwordHash": "d6185fbb84d230f9f7b5c16e28d411b784314223337093e9ab4b1aae8d4eac9bf7b9cf7dac25fe83089dd198c734ad2deb358c9b6a02765e477e3fe1b063476a",
+      "passwordSalt": "e15c1aae4ae6f44db12c3a7e0359718e",
+      "role": "department_head",
+      "departmentId": "health",
+      "ward": "Citywide",
+      "emailVerified": true,
+      "createdAt": "2026-12-23T13:44:11.947Z",
+      "lastLoginAt": "2026-12-25T18:33:41.908Z"
+    },
+    {
+      "id": "usr_dept_police",
+      "fullName": "Police & Public Safety Dept",
+      "email": "police.dept@gmail.com",
+      "passwordHash": "d6185fbb84d230f9f7b5c16e28d411b784314223337093e9ab4b1aae8d4eac9bf7b9cf7dac25fe83089dd198c734ad2deb358c9b6a02765e477e3fe1b063476a",
+      "passwordSalt": "e15c1aae4ae6f44db12c3a7e0359718e",
+      "role": "department_head",
+      "departmentId": "police",
+      "ward": "Citywide",
+      "emailVerified": true,
+      "createdAt": "2026-12-23T13:44:11.947Z",
+      "lastLoginAt": "2026-12-25T18:33:41.828Z"
+    },
+    {
+      "id": "usr_dept_environment",
+      "fullName": "Environment & Air Dept",
+      "email": "environment.dept@gmail.com",
+      "passwordHash": "d6185fbb84d230f9f7b5c16e28d411b784314223337093e9ab4b1aae8d4eac9bf7b9cf7dac25fe83089dd198c734ad2deb358c9b6a02765e477e3fe1b063476a",
+      "passwordSalt": "e15c1aae4ae6f44db12c3a7e0359718e",
+      "role": "department_head",
+      "departmentId": "environment",
+      "ward": "Citywide",
+      "emailVerified": true,
+      "createdAt": "2026-12-23T13:44:11.947Z"
+    },
+    {
+      "id": "usr_dept_animals",
+      "fullName": "Animal Welfare Dept",
+      "email": "animals.dept@gmail.com",
+      "passwordHash": "d6185fbb84d230f9f7b5c16e28d411b784314223337093e9ab4b1aae8d4eac9bf7b9cf7dac25fe83089dd198c734ad2deb358c9b6a02765e477e3fe1b063476a",
+      "passwordSalt": "e15c1aae4ae6f44db12c3a7e0359718e",
+      "role": "department_head",
+      "departmentId": "animal_welfare",
+      "ward": "Citywide",
+      "emailVerified": true,
+      "createdAt": "2026-12-23T13:44:11.947Z"
+    },
+    {
+      "id": "usr_developer",
+      "fullName": "Keshav Singh Tomar",
+      "email": "keshutomar16@gmail.com",
+      "passwordHash": "7c1364528bba4bbb3d50112c5448c91ab4fc2148bdeda38e6c4fcf804c3a48edc1d0746a027ff77aac738f241f1c2a9d553b28ee7db97eda584063084ac8fcf7",
+      "passwordSalt": "0e3141d6620770cad695d5e1e29cb7fd",
+      "role": "developer",
+      "ward": "Citywide",
+      "emailVerified": true,
+      "createdAt": "2026-12-01T08:30:00.000Z",
+      "displayName": "Keshav Singh Tomar",
+      "authProvider": "gmail_otp",
+      "passwordUpdatedAt": "2026-12-27T12:47:53.757Z",
+      "tokenVersion": 2
+    }
+  ],
+  "incidents": [
+    {
+      "id": "inc_001",
+      "ticketCode": "NS-2026-101",
+      "title": "Burst water main outside Govt. Higher Secondary School",
+      "description": "Clean drinking water main is gushing across the school entrance lane, flooding the pedestrian footpath just before afternoon dispersal.",
+      "originalLanguage": "English",
+      "departmentId": "water",
+      "secondaryDepartments": [
+        "roads",
+        "health"
+      ],
+      "ward": "Ward 04",
+      "address": "School Road, near Gate 2, Riverside",
+      "lat": 28.6212,
+      "lng": 77.2045,
+      "mapX": 38,
+      "mapY": 36,
+      "photoUrl": "/src/assets/images/report_water_leak_school_1798029592024.jpg",
+      "citizenConfirmed": false,
+      "sensorConfirmed": true,
+      "sensorNote": "Flow meter FM-04 spiked +340% at 09:14 AM",
+      "lifeThreatening": false,
+      "requiresHumanApproval": true,
+      "humanApprovalAction": "Authorize 300mm main valve shutoff affecting 420 homes",
+      "status": "awaiting_verification",
+      "proofPhotoUrl": "/src/assets/images/report_water_leak_school_1798029592024.jpg",
+      "priorityFactors": {
+        "safety": 7,
+        "peopleAffected": 8,
+        "vulnerablePlaces": 9,
+        "escalationRisk": 8,
+        "timePending": 3,
+        "evidenceStrength": 9
+      },
+      "effortFactors": {
+        "complexity": 6,
+        "crewSkills": 5,
+        "equipmentCost": 6,
+        "departmentsInvolved": 7,
+        "repairTime": 5
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Aarav Sharma",
+      "assignedCrewId": "usr_crew",
+      "assignedCrewName": "Vikram Patel (Rapid Hydro-2)",
+      "duplicateIds": [
+        "inc_002"
+      ],
+      "mergedFromCodes": [
+        "NS-2026-102"
+      ],
+      "rootCauseCluster": "RC-HYDRO-04",
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Isolate secondary school branch valve",
+          "done": true
+        },
+        {
+          "id": "c2",
+          "label": "Deploy orange perimeter cones & traffic marshal",
+          "done": true
+        },
+        {
+          "id": "c3",
+          "label": "Clamp burst pipe collar & test pressure",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-23T02:15:00.000Z",
+      "updatedAt": "2026-12-23T04:10:00.000Z",
+      "priorityScore": 74.5,
+      "priorityLevel": "High",
+      "effortScore": 57.5,
+      "slaTargetLabel": "Schedule within 24 hours"
+    },
+    {
+      "id": "inc_003",
+      "ticketCode": "NS-2026-103",
+      "title": "Overheating transformer box sparking near City Bakery shops",
+      "description": "Heavy soot mark and crackling arc sparks seen on sidewalk transformer enclosure beside crowded bakery row. Smell of burnt insulation.",
+      "originalLanguage": "English",
+      "departmentId": "fire",
+      "secondaryDepartments": [
+        "electricity",
+        "police"
+      ],
+      "ward": "Ward 09",
+      "address": "Bazaar Chowk, Old Market Row",
+      "lat": 28.6264,
+      "lng": 77.2212,
+      "mapX": 66,
+      "mapY": 33,
+      "photoUrl": "/src/assets/images/report_fire_hazard_proof_1798029595314.jpg",
+      "citizenConfirmed": false,
+      "sensorConfirmed": true,
+      "sensorNote": "Thermal relay TR-09 alerted 96°C casing spike",
+      "lifeThreatening": true,
+      "requiresHumanApproval": true,
+      "humanApprovalAction": "Cut Feeder B3 power line & dispatch Fire Tender FT-02",
+      "status": "emergency_bypass",
+      "priorityFactors": {
+        "safety": 10,
+        "peopleAffected": 9,
+        "vulnerablePlaces": 8,
+        "escalationRisk": 9,
+        "timePending": 2,
+        "evidenceStrength": 9
+      },
+      "effortFactors": {
+        "complexity": 7,
+        "crewSkills": 8,
+        "equipmentCost": 7,
+        "departmentsInvolved": 9,
+        "repairTime": 6
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Sunita Joshi",
+      "assignedCrewName": "Fire Engine Unit 02 + Lineman Squad",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "rootCauseCluster": "RC-FIRE-09",
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Evacuate adjacent bakery sidewalk (25m cordon)",
+          "done": true
+        },
+        {
+          "id": "c2",
+          "label": "Standby CO2/dry powder suppression unit",
+          "done": true
+        },
+        {
+          "id": "c3",
+          "label": "De-energize feeder with human officer sign-off",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-23T04:05:00.000Z",
+      "updatedAt": "2026-12-23T04:18:00.000Z",
+      "priorityScore": 84.5,
+      "priorityLevel": "Critical",
+      "effortScore": 74,
+      "slaTargetLabel": "Immediate human dispatch"
+    },
+    {
+      "id": "inc_004",
+      "ticketCode": "NS-2026-104",
+      "title": "Deep rainwater pothole at arterial intersection crosswalk",
+      "description": "Large crater holding rainwater causing sudden swerving of two-wheelers and school autos at peak hours.",
+      "originalLanguage": "English",
+      "departmentId": "roads",
+      "secondaryDepartments": [
+        "police"
+      ],
+      "ward": "Ward 06",
+      "address": "Tech Corridor Cross, Ring Road East",
+      "lat": 28.6041,
+      "lng": 77.2412,
+      "mapX": 80,
+      "mapY": 68,
+      "photoUrl": "/src/assets/images/report_road_pothole_1798029595403.jpg",
+      "citizenConfirmed": false,
+      "sensorConfirmed": true,
+      "sensorNote": "Fleet bus telemetry logged 14 severe jolt events",
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "assigned",
+      "priorityFactors": {
+        "safety": 7,
+        "peopleAffected": 9,
+        "vulnerablePlaces": 5,
+        "escalationRisk": 7,
+        "timePending": 7,
+        "evidenceStrength": 8
+      },
+      "effortFactors": {
+        "complexity": 5,
+        "crewSkills": 4,
+        "equipmentCost": 5,
+        "departmentsInvolved": 3,
+        "repairTime": 4
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Rohan Kulkarni",
+      "assignedCrewName": "Asphalt Hot-Mix Team A",
+      "duplicateIds": [],
+      "mergedFromCodes": [
+        "NS-2026-098"
+      ],
+      "rootCauseCluster": "RC-ROAD-06",
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Pump out standing rainwater",
+          "done": true
+        },
+        {
+          "id": "c2",
+          "label": "Apply tack coat and hot-mix aggregate",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-22T11:20:00.000Z",
+      "updatedAt": "2026-12-23T01:40:00.000Z",
+      "priorityScore": 72,
+      "priorityLevel": "High",
+      "effortScore": 43,
+      "slaTargetLabel": "Schedule within 24 hours"
+    },
+    {
+      "id": "inc_005",
+      "ticketCode": "NS-2026-105",
+      "title": "Dark crosswalk after primary streetlight pole outage",
+      "description": "Tall LED pole failed above pedestrian crossing leaving evening commuters invisible to turning vehicles.",
+      "originalLanguage": "English",
+      "departmentId": "electricity",
+      "secondaryDepartments": [
+        "police"
+      ],
+      "ward": "Ward 12",
+      "address": "Station Plaza Avenue, Zone 12",
+      "lat": 28.6165,
+      "lng": 77.2121,
+      "mapX": 52,
+      "mapY": 42,
+      "photoUrl": "/src/assets/images/report_streetlight_outage_1798029594016.jpg",
+      "citizenConfirmed": false,
+      "sensorConfirmed": true,
+      "sensorNote": "Smart pole PLC-124 offline since 18:40",
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "in_progress",
+      "priorityFactors": {
+        "safety": 7,
+        "peopleAffected": 7,
+        "vulnerablePlaces": 6,
+        "escalationRisk": 6,
+        "timePending": 6,
+        "evidenceStrength": 8
+      },
+      "effortFactors": {
+        "complexity": 4,
+        "crewSkills": 5,
+        "equipmentCost": 3,
+        "departmentsInvolved": 2,
+        "repairTime": 3
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Neha Verma",
+      "assignedCrewName": "Bucket Truck Unit L-03",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Inspect feeder relay fuse",
+          "done": true
+        },
+        {
+          "id": "c2",
+          "label": "Swap faulty LED driver module",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-22T19:05:00.000Z",
+      "updatedAt": "2026-12-23T03:00:00.000Z",
+      "priorityScore": 67,
+      "priorityLevel": "High",
+      "effortScore": 36.5,
+      "slaTargetLabel": "Schedule within 24 hours"
+    },
+    {
+      "id": "inc_006",
+      "ticketCode": "NS-2026-106",
+      "title": "Overflowing solid waste collection bay near residential block",
+      "description": "Four green waste bins are overflowing onto the sidewalk attracting stray dogs and obstructing pedestrians.",
+      "originalLanguage": "English",
+      "departmentId": "sanitation",
+      "secondaryDepartments": [
+        "health",
+        "animal_welfare"
+      ],
+      "ward": "Ward 01",
+      "address": "Block C Concrete Bay, Central Civic",
+      "lat": 28.6139,
+      "lng": 77.209,
+      "mapX": 48,
+      "mapY": 46,
+      "photoUrl": "/src/assets/images/report_garbage_overflow_1798029596141.jpg",
+      "citizenConfirmed": false,
+      "sensorConfirmed": true,
+      "sensorNote": "Ultrasonic bin sensor SB-02 reports 97% fill",
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "pending_review",
+      "priorityFactors": {
+        "safety": 4,
+        "peopleAffected": 6,
+        "vulnerablePlaces": 5,
+        "escalationRisk": 6,
+        "timePending": 8,
+        "evidenceStrength": 9
+      },
+      "effortFactors": {
+        "complexity": 2,
+        "crewSkills": 2,
+        "equipmentCost": 3,
+        "departmentsInvolved": 2,
+        "repairTime": 2
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Ananya Sen",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Dispatch hydraulic compactor #04",
+          "done": false
+        },
+        {
+          "id": "c2",
+          "label": "Sanitize concrete bay after pickup",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-21T16:40:00.000Z",
+      "updatedAt": "2026-12-22T22:10:00.000Z",
+      "priorityScore": 57.5,
+      "priorityLevel": "High",
+      "effortScore": 21.5,
+      "slaTargetLabel": "Schedule within 24 hours"
+    },
+    {
+      "id": "inc_007",
+      "ticketCode": "NS-2026-107",
+      "title": "School gate par paani bhar gaya hai (water pipe leak)",
+      "description": "School gate ke saamne subah se tez paani beh raha hai, bacchon ko chalne mein dikkat ho rahi hai.",
+      "originalLanguage": "Hinglish",
+      "translatedSummary": "Heavy water flow in front of the school gate since morning, making it hard for children to walk.",
+      "departmentId": "water",
+      "secondaryDepartments": [
+        "roads"
+      ],
+      "ward": "Ward 04",
+      "address": "Govt. School Front Gate, Riverside",
+      "lat": 28.6215,
+      "lng": 77.2049,
+      "mapX": 40,
+      "mapY": 38,
+      "photoUrl": "/src/assets/images/report_water_leak_school_1798029592024.jpg",
+      "citizenConfirmed": false,
+      "sensorConfirmed": true,
+      "sensorNote": "Likely duplicate of NS-2026-101 (42m distance)",
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "pending_review",
+      "priorityFactors": {
+        "safety": 7,
+        "peopleAffected": 8,
+        "vulnerablePlaces": 9,
+        "escalationRisk": 7,
+        "timePending": 2,
+        "evidenceStrength": 8
+      },
+      "effortFactors": {
+        "complexity": 5,
+        "crewSkills": 5,
+        "equipmentCost": 5,
+        "departmentsInvolved": 4,
+        "repairTime": 4
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Deepak Mishra",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "rootCauseCluster": "RC-HYDRO-04",
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Review for merge into NS-2026-101",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-23T03:00:00.000Z",
+      "updatedAt": "2026-12-23T03:00:00.000Z",
+      "priorityScore": 71,
+      "priorityLevel": "High",
+      "effortScore": 47,
+      "slaTargetLabel": "Schedule within 24 hours"
+    },
+    {
+      "id": "inc_008",
+      "ticketCode": "NS-2026-108",
+      "title": "Stagnant drainage culvert behind Riverside clinic",
+      "description": "Standing murky water attracting mosquitoes right behind the outpatient clinic wing.",
+      "originalLanguage": "English",
+      "departmentId": "health",
+      "secondaryDepartments": [
+        "water",
+        "sanitation"
+      ],
+      "ward": "Ward 04",
+      "address": "Depot Lane, Riverside Clinic",
+      "lat": 28.5998,
+      "lng": 77.198,
+      "mapX": 31,
+      "mapY": 61,
+      "citizenConfirmed": false,
+      "sensorConfirmed": false,
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "assigned",
+      "priorityFactors": {
+        "safety": 6,
+        "peopleAffected": 7,
+        "vulnerablePlaces": 9,
+        "escalationRisk": 8,
+        "timePending": 6,
+        "evidenceStrength": 6
+      },
+      "effortFactors": {
+        "complexity": 4,
+        "crewSkills": 4,
+        "equipmentCost": 4,
+        "departmentsInvolved": 6,
+        "repairTime": 4
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Farhan Khan",
+      "assignedCrewName": "Vector Control Fogging Team 1",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "rootCauseCluster": "RC-HYDRO-04",
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Clear silt obstruction in culvert",
+          "done": true
+        },
+        {
+          "id": "c2",
+          "label": "Run larvicide & evening fogging pass",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-21T09:10:00.000Z",
+      "updatedAt": "2026-12-22T15:30:00.000Z",
+      "priorityScore": 69.5,
+      "priorityLevel": "High",
+      "effortScore": 43,
+      "slaTargetLabel": "Schedule within 24 hours"
+    },
+    {
+      "id": "inc_009",
+      "ticketCode": "NS-2026-109",
+      "title": "Blocked fire hydrant H-07 with low pressure drop",
+      "description": "Parked delivery vans and debris blocking hydrant access beside timber shops; telemetry reads 28 PSI.",
+      "originalLanguage": "English",
+      "departmentId": "fire",
+      "secondaryDepartments": [
+        "police",
+        "water"
+      ],
+      "ward": "Ward 09",
+      "address": "Timber Lane, Old Market",
+      "lat": 28.6289,
+      "lng": 77.2245,
+      "mapX": 72,
+      "mapY": 28,
+      "citizenConfirmed": false,
+      "sensorConfirmed": true,
+      "sensorNote": "Hydrant pressure transducer dropped to 28 PSI",
+      "lifeThreatening": false,
+      "requiresHumanApproval": true,
+      "humanApprovalAction": "Issue immediate tow & valve line boost order",
+      "status": "pending_review",
+      "priorityFactors": {
+        "safety": 9,
+        "peopleAffected": 8,
+        "vulnerablePlaces": 6,
+        "escalationRisk": 8,
+        "timePending": 5,
+        "evidenceStrength": 9
+      },
+      "effortFactors": {
+        "complexity": 5,
+        "crewSkills": 6,
+        "equipmentCost": 5,
+        "departmentsInvolved": 7,
+        "repairTime": 4
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Harpreet Singh",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Restore 60+ PSI & clear access bay",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-22T14:20:00.000Z",
+      "updatedAt": "2026-12-23T02:15:00.000Z",
+      "priorityScore": 78,
+      "priorityLevel": "Critical",
+      "effortScore": 54,
+      "slaTargetLabel": "Immediate dispatch & senior alert"
+    },
+    {
+      "id": "inc_010",
+      "ticketCode": "NS-2026-110",
+      "title": "PM2.5 construction dust plume without mist barriers",
+      "description": "Demolition debris truck dumping uncovered rubble near residential towers; Sensor A-09 jumped to 268 AQI.",
+      "originalLanguage": "English",
+      "departmentId": "environment",
+      "secondaryDepartments": [
+        "roads"
+      ],
+      "ward": "Ward 14",
+      "address": "Metro Site Gate 2, West Bypass",
+      "lat": 28.6025,
+      "lng": 77.228,
+      "mapX": 64,
+      "mapY": 72,
+      "citizenConfirmed": false,
+      "sensorConfirmed": true,
+      "sensorNote": "AQI monitor A-09 peaked at 268 ug/m3",
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "in_progress",
+      "priorityFactors": {
+        "safety": 6,
+        "peopleAffected": 9,
+        "vulnerablePlaces": 7,
+        "escalationRisk": 7,
+        "timePending": 5,
+        "evidenceStrength": 9
+      },
+      "effortFactors": {
+        "complexity": 4,
+        "crewSkills": 4,
+        "equipmentCost": 6,
+        "departmentsInvolved": 4,
+        "repairTime": 5
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Priya Menon",
+      "assignedCrewName": "Anti-Smog Mist Unit 02",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Deploy mist cannon on downwind edge",
+          "done": true
+        },
+        {
+          "id": "c2",
+          "label": "Issue dust-cover compliance notice",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-22T07:45:00.000Z",
+      "updatedAt": "2026-12-23T01:10:00.000Z",
+      "priorityScore": 71,
+      "priorityLevel": "High",
+      "effortScore": 44.5,
+      "slaTargetLabel": "Schedule within 24 hours"
+    },
+    {
+      "id": "inc_011",
+      "ticketCode": "NS-2026-111",
+      "title": "Emergency lane blocked by illegal evening stalls",
+      "description": "Ambulance turning arc restricted near Night Market east entrance during peak hours.",
+      "originalLanguage": "English",
+      "departmentId": "police",
+      "secondaryDepartments": [
+        "roads"
+      ],
+      "ward": "Ward 12",
+      "address": "Night Market East Gate",
+      "lat": 28.6194,
+      "lng": 77.2314,
+      "mapX": 74,
+      "mapY": 48,
+      "citizenConfirmed": false,
+      "sensorConfirmed": false,
+      "lifeThreatening": false,
+      "requiresHumanApproval": true,
+      "humanApprovalAction": "Approve joint encroachment clearing shift",
+      "status": "pending_review",
+      "priorityFactors": {
+        "safety": 7,
+        "peopleAffected": 8,
+        "vulnerablePlaces": 6,
+        "escalationRisk": 7,
+        "timePending": 4,
+        "evidenceStrength": 6
+      },
+      "effortFactors": {
+        "complexity": 5,
+        "crewSkills": 6,
+        "equipmentCost": 3,
+        "departmentsInvolved": 6,
+        "repairTime": 5
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Arjun Mehta",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Verify emergency clearance markings",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-22T20:10:00.000Z",
+      "updatedAt": "2026-12-23T02:00:00.000Z",
+      "priorityScore": 66.5,
+      "priorityLevel": "High",
+      "effortScore": 51,
+      "slaTargetLabel": "Schedule within 24 hours"
+    },
+    {
+      "id": "inc_012",
+      "ticketCode": "NS-2026-112",
+      "title": "Injured stray dog sheltering near Sector 7 bus bay",
+      "description": "Limping dog with leg wound sitting close to moving traffic curb; needs humane rescue van.",
+      "originalLanguage": "English",
+      "departmentId": "animal_welfare",
+      "secondaryDepartments": [],
+      "ward": "Ward 01",
+      "address": "Sector 7 Bus Stop, Ring Road",
+      "lat": 28.5982,
+      "lng": 77.1912,
+      "mapX": 25,
+      "mapY": 66,
+      "citizenConfirmed": false,
+      "sensorConfirmed": false,
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "assigned",
+      "priorityFactors": {
+        "safety": 5,
+        "peopleAffected": 4,
+        "vulnerablePlaces": 3,
+        "escalationRisk": 6,
+        "timePending": 4,
+        "evidenceStrength": 7
+      },
+      "effortFactors": {
+        "complexity": 3,
+        "crewSkills": 5,
+        "equipmentCost": 3,
+        "departmentsInvolved": 1,
+        "repairTime": 3
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Kavya Rao",
+      "assignedCrewName": "Humane Rescue Van A-01",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Safely transport to municipal shelter vet",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-23T00:30:00.000Z",
+      "updatedAt": "2026-12-23T03:30:00.000Z",
+      "priorityScore": 47.5,
+      "priorityLevel": "Medium",
+      "effortScore": 32,
+      "slaTargetLabel": "Schedule within 3 days"
+    },
+    {
+      "id": "inc_013",
+      "ticketCode": "NS-2026-113",
+      "title": "Silent-area pressure loss on East Colony main feeder",
+      "description": "Automated alert: flow drop of 32% overnight with only 1 citizen call — proactive inspection scheduled.",
+      "originalLanguage": "English",
+      "departmentId": "water",
+      "secondaryDepartments": [],
+      "ward": "Ward 14",
+      "address": "East Colony Line 4",
+      "lat": 28.6095,
+      "lng": 77.2355,
+      "mapX": 84,
+      "mapY": 54,
+      "citizenConfirmed": true,
+      "sensorConfirmed": true,
+      "sensorNote": "Restored to nominal 54 PSI after seal replacement",
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "closed",
+      "proofPhotoUrl": "/src/assets/images/report_water_leak_school_1798029592024.jpg",
+      "priorityFactors": {
+        "safety": 4,
+        "peopleAffected": 6,
+        "vulnerablePlaces": 4,
+        "escalationRisk": 6,
+        "timePending": 2,
+        "evidenceStrength": 9
+      },
+      "effortFactors": {
+        "complexity": 4,
+        "crewSkills": 4,
+        "equipmentCost": 4,
+        "departmentsInvolved": 1,
+        "repairTime": 3
+      },
+      "reporterId": "usr_officer",
+      "reporterName": "IoT Twin Sensor",
+      "assignedCrewName": "Vikram Patel (Rapid Hydro-2)",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Replace gasket & verify pressure log",
+          "done": true
+        }
+      ],
+      "createdAt": "2026-12-20T05:00:00.000Z",
+      "updatedAt": "2026-12-21T14:20:00.000Z",
+      "priorityScore": 50,
+      "priorityLevel": "High",
+      "effortScore": 34,
+      "slaTargetLabel": "Schedule within 24 hours"
+    },
+    {
+      "id": "inc_014",
+      "ticketCode": "NS-2026-114",
+      "title": "Cloudy drinking water with muddy odor in East Colony",
+      "description": "Residents along Block D Lane 3 report brown tap water since 6 AM after overnight main repair.",
+      "originalLanguage": "English",
+      "departmentId": "water",
+      "secondaryDepartments": [
+        "health"
+      ],
+      "ward": "East Colony",
+      "address": "Block D, Lane 3, East Colony",
+      "lat": 28.6082,
+      "lng": 77.2341,
+      "mapX": 82,
+      "mapY": 56,
+      "photoUrl": "/src/assets/images/report_water_leak_school_1798029592024.jpg",
+      "citizenConfirmed": false,
+      "sensorConfirmed": true,
+      "sensorNote": "Turbidity sensor TW-14 flagged 8.4 NTU (limit 1.0)",
+      "lifeThreatening": false,
+      "requiresHumanApproval": true,
+      "humanApprovalAction": "Issue boil-water advisory & flush feeder loop",
+      "status": "pending_review",
+      "priorityFactors": {
+        "safety": 8,
+        "peopleAffected": 8,
+        "vulnerablePlaces": 7,
+        "escalationRisk": 8,
+        "timePending": 4,
+        "evidenceStrength": 9
+      },
+      "effortFactors": {
+        "complexity": 5,
+        "crewSkills": 6,
+        "equipmentCost": 5,
+        "departmentsInvolved": 5,
+        "repairTime": 5
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Nitin Deshmukh",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Collect laboratory bacteriological sample",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-23T01:40:00.000Z",
+      "updatedAt": "2026-12-23T03:10:00.000Z",
+      "priorityScore": 75.5,
+      "priorityLevel": "Critical",
+      "effortScore": 52.5,
+      "slaTargetLabel": "Immediate dispatch & senior alert"
+    },
+    {
+      "id": "inc_015",
+      "ticketCode": "NS-2026-115",
+      "title": "Minor stormwater grate tilt near Central Park gate",
+      "description": "Metal drain cover sits slightly crooked next to the jogging path; no active flooding yet.",
+      "originalLanguage": "English",
+      "departmentId": "water",
+      "secondaryDepartments": [],
+      "ward": "Central Civic",
+      "address": "Green Park East Entry Gate",
+      "lat": 28.6152,
+      "lng": 77.2071,
+      "mapX": 46,
+      "mapY": 49,
+      "citizenConfirmed": false,
+      "sensorConfirmed": false,
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "assigned",
+      "priorityFactors": {
+        "safety": 3,
+        "peopleAffected": 3,
+        "vulnerablePlaces": 2,
+        "escalationRisk": 3,
+        "timePending": 5,
+        "evidenceStrength": 5
+      },
+      "effortFactors": {
+        "complexity": 2,
+        "crewSkills": 2,
+        "equipmentCost": 2,
+        "departmentsInvolved": 1,
+        "repairTime": 2
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Simran Kaur",
+      "assignedCrewName": "Drain Maintenance Team C",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Reset grate bolts & inspect frame",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-21T10:15:00.000Z",
+      "updatedAt": "2026-12-22T09:00:00.000Z",
+      "priorityScore": 32.5,
+      "priorityLevel": "Medium",
+      "effortScore": 18.5,
+      "slaTargetLabel": "Schedule within 3 days"
+    },
+    {
+      "id": "inc_016",
+      "ticketCode": "NS-2026-116",
+      "title": "Red traffic signal stuck off at Central Flyover junction",
+      "description": "Four-way signal went completely blank during morning peak rush causing near collisions.",
+      "originalLanguage": "English",
+      "departmentId": "roads",
+      "secondaryDepartments": [
+        "police",
+        "electricity"
+      ],
+      "ward": "Central Civic",
+      "address": "Central Flyover Cross, Ring Road",
+      "lat": 28.6181,
+      "lng": 77.2162,
+      "mapX": 58,
+      "mapY": 41,
+      "photoUrl": "/src/assets/images/report_streetlight_outage_1798029594016.jpg",
+      "citizenConfirmed": false,
+      "sensorConfirmed": true,
+      "sensorNote": "Controller TC-22 heartbeat lost since 08:12",
+      "lifeThreatening": true,
+      "requiresHumanApproval": true,
+      "humanApprovalAction": "Switch intersection to flashing amber & post marshal",
+      "status": "emergency_bypass",
+      "priorityFactors": {
+        "safety": 9,
+        "peopleAffected": 10,
+        "vulnerablePlaces": 6,
+        "escalationRisk": 9,
+        "timePending": 3,
+        "evidenceStrength": 9
+      },
+      "effortFactors": {
+        "complexity": 6,
+        "crewSkills": 7,
+        "equipmentCost": 5,
+        "departmentsInvolved": 7,
+        "repairTime": 4
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Karan Malhotra",
+      "assignedCrewName": "Signal Rapid Unit S-01",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Deploy manual traffic constable",
+          "done": true
+        },
+        {
+          "id": "c2",
+          "label": "Replace power supply board",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-23T03:40:00.000Z",
+      "updatedAt": "2026-12-23T04:05:00.000Z",
+      "priorityScore": 81.5,
+      "priorityLevel": "Critical",
+      "effortScore": 59.5,
+      "slaTargetLabel": "Immediate human dispatch"
+    },
+    {
+      "id": "inc_017",
+      "ticketCode": "NS-2026-117",
+      "title": "Broken concrete divider stones spilling onto left lane",
+      "description": "After a late-night truck scrape, two curb blocks drifted into the fast lane near Metro Pillar 18.",
+      "originalLanguage": "English",
+      "departmentId": "roads",
+      "secondaryDepartments": [
+        "police"
+      ],
+      "ward": "Tech Corridor",
+      "address": "Metro Pillar 18, Tech Corridor",
+      "lat": 28.6063,
+      "lng": 77.2398,
+      "mapX": 78,
+      "mapY": 64,
+      "photoUrl": "/src/assets/images/report_road_pothole_1798029595403.jpg",
+      "citizenConfirmed": false,
+      "sensorConfirmed": false,
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "in_progress",
+      "priorityFactors": {
+        "safety": 7,
+        "peopleAffected": 7,
+        "vulnerablePlaces": 4,
+        "escalationRisk": 6,
+        "timePending": 4,
+        "evidenceStrength": 7
+      },
+      "effortFactors": {
+        "complexity": 3,
+        "crewSkills": 3,
+        "equipmentCost": 4,
+        "departmentsInvolved": 2,
+        "repairTime": 3
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Ritika Joshi",
+      "assignedCrewName": "Highway Works Squad B",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Lift loose curb blocks to shoulder",
+          "done": true
+        }
+      ],
+      "createdAt": "2026-12-22T18:20:00.000Z",
+      "updatedAt": "2026-12-23T02:10:00.000Z",
+      "priorityScore": 61,
+      "priorityLevel": "High",
+      "effortScore": 30,
+      "slaTargetLabel": "Schedule within 24 hours"
+    },
+    {
+      "id": "inc_018",
+      "ticketCode": "NS-2026-118",
+      "title": "Faded zebra crossing stripes outside Library Square",
+      "description": "White road paint is worn thin making the pedestrian crossing hard to spot after sunset.",
+      "originalLanguage": "English",
+      "departmentId": "roads",
+      "secondaryDepartments": [],
+      "ward": "Central Civic",
+      "address": "Library Square, Avenue 2",
+      "lat": 28.6122,
+      "lng": 77.2054,
+      "mapX": 43,
+      "mapY": 51,
+      "citizenConfirmed": false,
+      "sensorConfirmed": false,
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "pending_review",
+      "priorityFactors": {
+        "safety": 4,
+        "peopleAffected": 5,
+        "vulnerablePlaces": 5,
+        "escalationRisk": 3,
+        "timePending": 6,
+        "evidenceStrength": 4
+      },
+      "effortFactors": {
+        "complexity": 2,
+        "crewSkills": 2,
+        "equipmentCost": 3,
+        "departmentsInvolved": 1,
+        "repairTime": 3
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Shruti Jain",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Schedule thermoplastic striping team",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-19T09:00:00.000Z",
+      "updatedAt": "2026-12-21T11:30:00.000Z",
+      "priorityScore": 44,
+      "priorityLevel": "Medium",
+      "effortScore": 21.5,
+      "slaTargetLabel": "Schedule within 3 days"
+    },
+    {
+      "id": "inc_019",
+      "ticketCode": "NS-2026-119",
+      "title": "Footpath tiles lifted by tree roots near Bus Terminal",
+      "description": "Uneven interlocking paver blocks create a slight tripping spot along the commuter walkway.",
+      "originalLanguage": "English",
+      "departmentId": "roads",
+      "secondaryDepartments": [
+        "environment"
+      ],
+      "ward": "Station Plaza",
+      "address": "North Bus Terminal Footpath",
+      "lat": 28.6229,
+      "lng": 77.2118,
+      "mapX": 51,
+      "mapY": 34,
+      "citizenConfirmed": true,
+      "sensorConfirmed": false,
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "closed",
+      "proofPhotoUrl": "/src/assets/images/report_road_pothole_1798029595403.jpg",
+      "priorityFactors": {
+        "safety": 3,
+        "peopleAffected": 5,
+        "vulnerablePlaces": 3,
+        "escalationRisk": 2,
+        "timePending": 4,
+        "evidenceStrength": 6
+      },
+      "effortFactors": {
+        "complexity": 3,
+        "crewSkills": 3,
+        "equipmentCost": 3,
+        "departmentsInvolved": 2,
+        "repairTime": 3
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Mohit Arora",
+      "assignedCrewName": "Civil Masonry Unit 4",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Re-level paver bed with sand cushion",
+          "done": true
+        }
+      ],
+      "createdAt": "2026-12-18T12:00:00.000Z",
+      "updatedAt": "2026-12-20T16:40:00.000Z",
+      "priorityScore": 36.5,
+      "priorityLevel": "Medium",
+      "effortScore": 28.5,
+      "slaTargetLabel": "Schedule within 3 days"
+    },
+    {
+      "id": "inc_020",
+      "ticketCode": "NS-2026-120",
+      "title": "Low-hanging live service cable brushing delivery trucks",
+      "description": "Heavy wind loosened a 415V overhead wire crossing West Market lane at windshield height.",
+      "originalLanguage": "English",
+      "departmentId": "electricity",
+      "secondaryDepartments": [
+        "fire",
+        "police"
+      ],
+      "ward": "Old Market",
+      "address": "West Market Spice Lane",
+      "lat": 28.6248,
+      "lng": 77.2194,
+      "mapX": 63,
+      "mapY": 36,
+      "photoUrl": "/src/assets/images/report_fire_hazard_proof_1798029595314.jpg",
+      "citizenConfirmed": false,
+      "sensorConfirmed": true,
+      "sensorNote": "Feeder leakage breaker FLB-03 tripped twice",
+      "lifeThreatening": true,
+      "requiresHumanApproval": true,
+      "humanApprovalAction": "Isolate LT feeder line before lineman bucket entry",
+      "status": "emergency_bypass",
+      "priorityFactors": {
+        "safety": 10,
+        "peopleAffected": 8,
+        "vulnerablePlaces": 7,
+        "escalationRisk": 9,
+        "timePending": 2,
+        "evidenceStrength": 9
+      },
+      "effortFactors": {
+        "complexity": 6,
+        "crewSkills": 8,
+        "equipmentCost": 5,
+        "departmentsInvolved": 6,
+        "repairTime": 4
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Ramesh Gupta",
+      "assignedCrewName": "Emergency Lineman Squad E-02",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Block trucks from entering lane",
+          "done": true
+        },
+        {
+          "id": "c2",
+          "label": "Re-tension insulated ABC cable",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-23T04:12:00.000Z",
+      "updatedAt": "2026-12-23T04:22:00.000Z",
+      "priorityScore": 81,
+      "priorityLevel": "Critical",
+      "effortScore": 60.5,
+      "slaTargetLabel": "Immediate human dispatch"
+    },
+    {
+      "id": "inc_021",
+      "ticketCode": "NS-2026-121",
+      "title": "Voltage fluctuations tripping hospital wing backup UPS",
+      "description": "Substation phase imbalance near District Hospital Annex causing repeated surges since morning.",
+      "originalLanguage": "English",
+      "departmentId": "electricity",
+      "secondaryDepartments": [
+        "health"
+      ],
+      "ward": "Riverside",
+      "address": "District Hospital Annex Road",
+      "lat": 28.6015,
+      "lng": 77.2008,
+      "mapX": 34,
+      "mapY": 58,
+      "citizenConfirmed": false,
+      "sensorConfirmed": true,
+      "sensorNote": "Smart meter SM-408 logged 268V peak spikes",
+      "lifeThreatening": false,
+      "requiresHumanApproval": true,
+      "humanApprovalAction": "Transfer annex load to secondary ring feeder",
+      "status": "assigned",
+      "priorityFactors": {
+        "safety": 8,
+        "peopleAffected": 7,
+        "vulnerablePlaces": 10,
+        "escalationRisk": 8,
+        "timePending": 3,
+        "evidenceStrength": 9
+      },
+      "effortFactors": {
+        "complexity": 6,
+        "crewSkills": 7,
+        "equipmentCost": 5,
+        "departmentsInvolved": 4,
+        "repairTime": 4
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Dr. Sanjay Kulkarni",
+      "assignedCrewName": "Substation Protection Team 1",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Verify neutral earthing impedance",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-23T00:50:00.000Z",
+      "updatedAt": "2026-12-23T03:05:00.000Z",
+      "priorityScore": 77,
+      "priorityLevel": "Critical",
+      "effortScore": 55,
+      "slaTargetLabel": "Immediate dispatch & senior alert"
+    },
+    {
+      "id": "inc_022",
+      "ticketCode": "NS-2026-122",
+      "title": "Two park walkway lamp posts flickering near Sector 5 lawn",
+      "description": "Solar LED posts blink intermittently after 9 PM; surrounding street remains lit.",
+      "originalLanguage": "English",
+      "departmentId": "electricity",
+      "secondaryDepartments": [],
+      "ward": "Central Civic",
+      "address": "Sector 5 Community Lawn",
+      "lat": 28.6114,
+      "lng": 77.2145,
+      "mapX": 54,
+      "mapY": 54,
+      "photoUrl": "/src/assets/images/report_streetlight_outage_1798029594016.jpg",
+      "citizenConfirmed": false,
+      "sensorConfirmed": false,
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "pending_review",
+      "priorityFactors": {
+        "safety": 3,
+        "peopleAffected": 4,
+        "vulnerablePlaces": 2,
+        "escalationRisk": 2,
+        "timePending": 5,
+        "evidenceStrength": 5
+      },
+      "effortFactors": {
+        "complexity": 2,
+        "crewSkills": 3,
+        "equipmentCost": 2,
+        "departmentsInvolved": 1,
+        "repairTime": 2
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Tanvi Kapoor",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Swap battery pack inside pole base",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-21T20:10:00.000Z",
+      "updatedAt": "2026-12-22T08:15:00.000Z",
+      "priorityScore": 33,
+      "priorityLevel": "Medium",
+      "effortScore": 21,
+      "slaTargetLabel": "Schedule within 3 days"
+    },
+    {
+      "id": "inc_023",
+      "ticketCode": "NS-2026-123",
+      "title": "Broken smart meter cover door on roadside feeder pillar",
+      "description": "Metal cabinet latch cracked open near footpath; internal live busbars still shielded.",
+      "originalLanguage": "English",
+      "departmentId": "electricity",
+      "secondaryDepartments": [],
+      "ward": "East Colony",
+      "address": "East Colony Market Corner",
+      "lat": 28.6108,
+      "lng": 77.2321,
+      "mapX": 79,
+      "mapY": 52,
+      "citizenConfirmed": false,
+      "sensorConfirmed": false,
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "in_progress",
+      "priorityFactors": {
+        "safety": 4,
+        "peopleAffected": 3,
+        "vulnerablePlaces": 3,
+        "escalationRisk": 4,
+        "timePending": 6,
+        "evidenceStrength": 6
+      },
+      "effortFactors": {
+        "complexity": 2,
+        "crewSkills": 2,
+        "equipmentCost": 2,
+        "departmentsInvolved": 1,
+        "repairTime": 2
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Deepak Nair",
+      "assignedCrewName": "Maintenance Van E-05",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Weld replacement padlock hasp",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-20T14:00:00.000Z",
+      "updatedAt": "2026-12-22T17:40:00.000Z",
+      "priorityScore": 40.5,
+      "priorityLevel": "Medium",
+      "effortScore": 18.5,
+      "slaTargetLabel": "Schedule within 3 days"
+    },
+    {
+      "id": "inc_024",
+      "ticketCode": "NS-2026-124",
+      "title": "Biomedical waste bags dumped behind private clinic alley",
+      "description": "Yellow sealed clinic waste sacks left beside open domestic bin instead of authorized pickup.",
+      "originalLanguage": "English",
+      "departmentId": "sanitation",
+      "secondaryDepartments": [
+        "health",
+        "environment"
+      ],
+      "ward": "Old Market",
+      "address": "Clinic Lane, Behind Old Market",
+      "lat": 28.6254,
+      "lng": 77.2232,
+      "mapX": 70,
+      "mapY": 31,
+      "photoUrl": "/src/assets/images/report_garbage_overflow_1798029596141.jpg",
+      "citizenConfirmed": false,
+      "sensorConfirmed": true,
+      "sensorNote": "Smart bin camera flagged hazardous bag color code",
+      "lifeThreatening": false,
+      "requiresHumanApproval": true,
+      "humanApprovalAction": "Dispatch hazmat bio-waste van & issue penalty notice",
+      "status": "assigned",
+      "priorityFactors": {
+        "safety": 8,
+        "peopleAffected": 7,
+        "vulnerablePlaces": 8,
+        "escalationRisk": 8,
+        "timePending": 4,
+        "evidenceStrength": 9
+      },
+      "effortFactors": {
+        "complexity": 5,
+        "crewSkills": 6,
+        "equipmentCost": 5,
+        "departmentsInvolved": 6,
+        "repairTime": 3
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Pooja Bhatia",
+      "assignedCrewName": "Bio-Safety Disposal Crew",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Seal & lift yellow bags into bio-container",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-23T01:15:00.000Z",
+      "updatedAt": "2026-12-23T03:00:00.000Z",
+      "priorityScore": 75,
+      "priorityLevel": "Critical",
+      "effortScore": 51,
+      "slaTargetLabel": "Immediate dispatch & senior alert"
+    },
+    {
+      "id": "inc_025",
+      "ticketCode": "NS-2026-125",
+      "title": "Morning garbage truck missed Residential Lane 7",
+      "description": "Ghar ke bahar se aaj subah koode ki gaadi nahi aayi, sabke bins bhare pade hain.",
+      "originalLanguage": "Hinglish",
+      "translatedSummary": "Garbage truck missed Residential Lane 7 this morning; all household bins are full.",
+      "departmentId": "sanitation",
+      "secondaryDepartments": [],
+      "ward": "East Colony",
+      "address": "Lane 7, East Colony Housing",
+      "lat": 28.6074,
+      "lng": 77.2366,
+      "mapX": 85,
+      "mapY": 60,
+      "citizenConfirmed": false,
+      "sensorConfirmed": false,
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "pending_review",
+      "priorityFactors": {
+        "safety": 3,
+        "peopleAffected": 5,
+        "vulnerablePlaces": 3,
+        "escalationRisk": 4,
+        "timePending": 4,
+        "evidenceStrength": 5
+      },
+      "effortFactors": {
+        "complexity": 1,
+        "crewSkills": 2,
+        "equipmentCost": 2,
+        "departmentsInvolved": 1,
+        "repairTime": 2
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Sunil Yadav",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Re-route afternoon compactor trip",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-23T02:30:00.000Z",
+      "updatedAt": "2026-12-23T02:30:00.000Z",
+      "priorityScore": 38.5,
+      "priorityLevel": "Medium",
+      "effortScore": 15.5,
+      "slaTargetLabel": "Schedule within 3 days"
+    },
+    {
+      "id": "inc_026",
+      "ticketCode": "NS-2026-126",
+      "title": "Public toilet tap leaking & soap dispenser empty at plaza",
+      "description": "Washroom block needs routine janitorial restocking and washer replacement.",
+      "originalLanguage": "English",
+      "departmentId": "sanitation",
+      "secondaryDepartments": [
+        "water"
+      ],
+      "ward": "Station Plaza",
+      "address": "Station Plaza Gate B Restroom",
+      "lat": 28.6199,
+      "lng": 77.2111,
+      "mapX": 49,
+      "mapY": 38,
+      "citizenConfirmed": false,
+      "sensorConfirmed": false,
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "in_progress",
+      "priorityFactors": {
+        "safety": 2,
+        "peopleAffected": 5,
+        "vulnerablePlaces": 3,
+        "escalationRisk": 3,
+        "timePending": 5,
+        "evidenceStrength": 5
+      },
+      "effortFactors": {
+        "complexity": 2,
+        "crewSkills": 1,
+        "equipmentCost": 1,
+        "departmentsInvolved": 2,
+        "repairTime": 2
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Anjali Tiwari",
+      "assignedCrewName": "Hygiene Crew H-03",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Fix tap washer & sanitize floor",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-22T08:40:00.000Z",
+      "updatedAt": "2026-12-23T00:20:00.000Z",
+      "priorityScore": 35,
+      "priorityLevel": "Medium",
+      "effortScore": 16,
+      "slaTargetLabel": "Schedule within 3 days"
+    },
+    {
+      "id": "inc_027",
+      "ticketCode": "NS-2026-127",
+      "title": "Vegetable market organic waste pile cleared & swept",
+      "description": "Evening market vegetable leftovers composted and concrete pad washed with disinfectant.",
+      "originalLanguage": "English",
+      "departmentId": "sanitation",
+      "secondaryDepartments": [],
+      "ward": "Old Market",
+      "address": "Vegetable Market East Shed",
+      "lat": 28.6271,
+      "lng": 77.2261,
+      "mapX": 75,
+      "mapY": 30,
+      "photoUrl": "/src/assets/images/report_garbage_overflow_1798029596141.jpg",
+      "proofPhotoUrl": "/src/assets/images/report_garbage_overflow_1798029596141.jpg",
+      "citizenConfirmed": true,
+      "sensorConfirmed": true,
+      "sensorNote": "Bin SB-09 dropped from 95% to 12%",
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "closed",
+      "priorityFactors": {
+        "safety": 4,
+        "peopleAffected": 6,
+        "vulnerablePlaces": 4,
+        "escalationRisk": 5,
+        "timePending": 2,
+        "evidenceStrength": 8
+      },
+      "effortFactors": {
+        "complexity": 2,
+        "crewSkills": 2,
+        "equipmentCost": 3,
+        "departmentsInvolved": 1,
+        "repairTime": 2
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Manoj Tiwari",
+      "assignedCrewName": "Compactor Crew C-02",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Sweep & pressure-wash shed bay",
+          "done": true
+        }
+      ],
+      "createdAt": "2026-12-20T06:00:00.000Z",
+      "updatedAt": "2026-12-21T19:00:00.000Z",
+      "priorityScore": 47.5,
+      "priorityLevel": "Medium",
+      "effortScore": 20,
+      "slaTargetLabel": "Schedule within 3 days"
+    },
+    {
+      "id": "inc_028",
+      "ticketCode": "NS-2026-128",
+      "title": "LPG cylinder leak smell inside closed restaurant kitchen",
+      "description": "Watchman reported strong cooking gas odor escaping rear shutter next to residential stairs.",
+      "originalLanguage": "English",
+      "departmentId": "fire",
+      "secondaryDepartments": [
+        "police"
+      ],
+      "ward": "Station Plaza",
+      "address": "Food Court Alley, Station Plaza",
+      "lat": 28.6208,
+      "lng": 77.2139,
+      "mapX": 55,
+      "mapY": 37,
+      "photoUrl": "/src/assets/images/report_fire_hazard_proof_1798029595314.jpg",
+      "citizenConfirmed": false,
+      "sensorConfirmed": true,
+      "sensorNote": "Gas sniffer probe alerted 14% LEL near alley vent",
+      "lifeThreatening": true,
+      "requiresHumanApproval": true,
+      "humanApprovalAction": "Cut building power & ventilate kitchen shutter",
+      "status": "emergency_bypass",
+      "priorityFactors": {
+        "safety": 10,
+        "peopleAffected": 9,
+        "vulnerablePlaces": 7,
+        "escalationRisk": 10,
+        "timePending": 1,
+        "evidenceStrength": 9
+      },
+      "effortFactors": {
+        "complexity": 6,
+        "crewSkills": 8,
+        "equipmentCost": 5,
+        "departmentsInvolved": 5,
+        "repairTime": 3
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Vikas Rana",
+      "assignedCrewName": "Hazmat Rescue Tender FT-01",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Shut outdoor LPG bank valve",
+          "done": true
+        },
+        {
+          "id": "c2",
+          "label": "Clear 40m pedestrian buffer",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-23T04:15:00.000Z",
+      "updatedAt": "2026-12-23T04:20:00.000Z",
+      "priorityScore": 83.5,
+      "priorityLevel": "Critical",
+      "effortScore": 57.5,
+      "slaTargetLabel": "Immediate human dispatch"
+    },
+    {
+      "id": "inc_029",
+      "ticketCode": "NS-2026-129",
+      "title": "Expired fire extinguishers & locked exit in mall basement",
+      "description": "Routine safety tip: B2 parking fire stairwell chained shut and hose reel nozzle missing.",
+      "originalLanguage": "English",
+      "departmentId": "fire",
+      "secondaryDepartments": [
+        "police"
+      ],
+      "ward": "Tech Corridor",
+      "address": "City Mall B2 Parking, Tech Corridor",
+      "lat": 28.6054,
+      "lng": 77.2432,
+      "mapX": 83,
+      "mapY": 66,
+      "citizenConfirmed": false,
+      "sensorConfirmed": false,
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "pending_review",
+      "priorityFactors": {
+        "safety": 7,
+        "peopleAffected": 8,
+        "vulnerablePlaces": 5,
+        "escalationRisk": 7,
+        "timePending": 6,
+        "evidenceStrength": 6
+      },
+      "effortFactors": {
+        "complexity": 3,
+        "crewSkills": 4,
+        "equipmentCost": 3,
+        "departmentsInvolved": 3,
+        "repairTime": 3
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Rhea Sharma",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Conduct joint fire audit inspection",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-21T15:00:00.000Z",
+      "updatedAt": "2026-12-22T12:20:00.000Z",
+      "priorityScore": 67,
+      "priorityLevel": "High",
+      "effortScore": 32.5,
+      "slaTargetLabel": "Schedule within 24 hours"
+    },
+    {
+      "id": "inc_030",
+      "ticketCode": "NS-2026-130",
+      "title": "Routine annual hydrant flow flush at Civic Gate H-01",
+      "description": "Scheduled pressure verification and valve greasing completed with nominal 68 PSI.",
+      "originalLanguage": "English",
+      "departmentId": "fire",
+      "secondaryDepartments": [
+        "water"
+      ],
+      "ward": "Central Civic",
+      "address": "Civic Gate Plaza, H-01",
+      "lat": 28.6165,
+      "lng": 77.2121,
+      "mapX": 52,
+      "mapY": 42,
+      "citizenConfirmed": true,
+      "sensorConfirmed": true,
+      "sensorNote": "Flow test stable at 68 PSI",
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "closed",
+      "proofPhotoUrl": "/src/assets/images/report_fire_hazard_proof_1798029595314.jpg",
+      "priorityFactors": {
+        "safety": 2,
+        "peopleAffected": 3,
+        "vulnerablePlaces": 2,
+        "escalationRisk": 2,
+        "timePending": 1,
+        "evidenceStrength": 9
+      },
+      "effortFactors": {
+        "complexity": 2,
+        "crewSkills": 3,
+        "equipmentCost": 2,
+        "departmentsInvolved": 2,
+        "repairTime": 2
+      },
+      "reporterId": "usr_officer",
+      "reporterName": "Fire Safety Inspector",
+      "assignedCrewName": "Station HQ Hydrant Crew",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Repaint reflective cap & log PSI",
+          "done": true
+        }
+      ],
+      "createdAt": "2026-12-19T07:00:00.000Z",
+      "updatedAt": "2026-12-20T11:00:00.000Z",
+      "priorityScore": 28,
+      "priorityLevel": "Medium",
+      "effortScore": 22.5,
+      "slaTargetLabel": "Schedule within 3 days"
+    },
+    {
+      "id": "inc_031",
+      "ticketCode": "NS-2026-131",
+      "title": "Suspected dengue cluster — 6 fevers near Riverside Colony",
+      "description": "Community clinic flagged six positive rapid tests within 300m in 48 hours.",
+      "originalLanguage": "English",
+      "departmentId": "health",
+      "secondaryDepartments": [
+        "sanitation",
+        "water"
+      ],
+      "ward": "Riverside",
+      "address": "Riverside Colony Lane 2",
+      "lat": 28.6004,
+      "lng": 77.1965,
+      "mapX": 29,
+      "mapY": 62,
+      "citizenConfirmed": false,
+      "sensorConfirmed": true,
+      "sensorNote": "Oviposition trap count 3x seasonal threshold",
+      "lifeThreatening": false,
+      "requiresHumanApproval": true,
+      "humanApprovalAction": "Approve door-to-door fever camp & evening thermal fogging",
+      "status": "assigned",
+      "priorityFactors": {
+        "safety": 8,
+        "peopleAffected": 9,
+        "vulnerablePlaces": 8,
+        "escalationRisk": 9,
+        "timePending": 4,
+        "evidenceStrength": 9
+      },
+      "effortFactors": {
+        "complexity": 6,
+        "crewSkills": 7,
+        "equipmentCost": 6,
+        "departmentsInvolved": 6,
+        "repairTime": 5
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Dr. Meera Iyer",
+      "assignedCrewName": "Vector Control Rapid Squad 2",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Fog all 4 adjacent lanes",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-23T01:00:00.000Z",
+      "updatedAt": "2026-12-23T03:45:00.000Z",
+      "priorityScore": 80.5,
+      "priorityLevel": "Critical",
+      "effortScore": 61,
+      "slaTargetLabel": "Immediate dispatch & senior alert"
+    },
+    {
+      "id": "inc_032",
+      "ticketCode": "NS-2026-132",
+      "title": "Uncovered food prep & spoiled dairy check at Night Market",
+      "description": "Two street stalls reported reheating unrefrigerated milk sweets causing stomach upset reports.",
+      "originalLanguage": "English",
+      "departmentId": "health",
+      "secondaryDepartments": [
+        "sanitation"
+      ],
+      "ward": "Old Market",
+      "address": "Night Market Sweet Row",
+      "lat": 28.6224,
+      "lng": 77.2279,
+      "mapX": 72,
+      "mapY": 44,
+      "citizenConfirmed": false,
+      "sensorConfirmed": false,
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "pending_review",
+      "priorityFactors": {
+        "safety": 6,
+        "peopleAffected": 7,
+        "vulnerablePlaces": 4,
+        "escalationRisk": 6,
+        "timePending": 5,
+        "evidenceStrength": 5
+      },
+      "effortFactors": {
+        "complexity": 3,
+        "crewSkills": 4,
+        "equipmentCost": 2,
+        "departmentsInvolved": 2,
+        "repairTime": 3
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Suresh Menon",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Sample dairy batch & inspect hygiene grade",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-22T17:15:00.000Z",
+      "updatedAt": "2026-12-22T22:00:00.000Z",
+      "priorityScore": 57,
+      "priorityLevel": "High",
+      "effortScore": 29.5,
+      "slaTargetLabel": "Schedule within 24 hours"
+    },
+    {
+      "id": "inc_033",
+      "ticketCode": "NS-2026-133",
+      "title": "Primary clinic pharmacy running low on ORS & paracetamol",
+      "description": "Clinic staff asked for standard weekly restock before the weekend rush.",
+      "originalLanguage": "English",
+      "departmentId": "health",
+      "secondaryDepartments": [],
+      "ward": "East Colony",
+      "address": "East Colony Urban Health Center",
+      "lat": 28.6098,
+      "lng": 77.2338,
+      "mapX": 81,
+      "mapY": 55,
+      "citizenConfirmed": false,
+      "sensorConfirmed": true,
+      "sensorNote": "Inventory tracker shows 18% stock remaining",
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "in_progress",
+      "priorityFactors": {
+        "safety": 4,
+        "peopleAffected": 5,
+        "vulnerablePlaces": 6,
+        "escalationRisk": 4,
+        "timePending": 3,
+        "evidenceStrength": 7
+      },
+      "effortFactors": {
+        "complexity": 2,
+        "crewSkills": 2,
+        "equipmentCost": 3,
+        "departmentsInvolved": 1,
+        "repairTime": 2
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Nurse Rekha Pillai",
+      "assignedCrewName": "Medical Logistics Van M-02",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Dispatch 400 ORS & fever syrup packs",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-22T09:30:00.000Z",
+      "updatedAt": "2026-12-23T01:00:00.000Z",
+      "priorityScore": 47,
+      "priorityLevel": "Medium",
+      "effortScore": 20,
+      "slaTargetLabel": "Schedule within 3 days"
+    },
+    {
+      "id": "inc_034",
+      "ticketCode": "NS-2026-134",
+      "title": "Quarterly overhead water tank chlorination completed",
+      "description": "Municipal school wing rooftop tank scrubbed, disinfected, and certified potable.",
+      "originalLanguage": "English",
+      "departmentId": "health",
+      "secondaryDepartments": [
+        "water"
+      ],
+      "ward": "Riverside",
+      "address": "Govt. School Rooftop Tank, Riverside",
+      "lat": 28.6218,
+      "lng": 77.2039,
+      "mapX": 36,
+      "mapY": 34,
+      "citizenConfirmed": true,
+      "sensorConfirmed": true,
+      "sensorNote": "Residual chlorine optimal at 0.4 mg/L",
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "closed",
+      "proofPhotoUrl": "/src/assets/images/report_water_leak_school_1798029592024.jpg",
+      "priorityFactors": {
+        "safety": 2,
+        "peopleAffected": 4,
+        "vulnerablePlaces": 5,
+        "escalationRisk": 2,
+        "timePending": 1,
+        "evidenceStrength": 9
+      },
+      "effortFactors": {
+        "complexity": 2,
+        "crewSkills": 2,
+        "equipmentCost": 2,
+        "departmentsInvolved": 2,
+        "repairTime": 2
+      },
+      "reporterId": "usr_officer",
+      "reporterName": "Health Inspector",
+      "assignedCrewName": "Sanitary Testing Team 1",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Attach signed potability certificate",
+          "done": true
+        }
+      ],
+      "createdAt": "2026-12-18T08:00:00.000Z",
+      "updatedAt": "2026-12-20T13:15:00.000Z",
+      "priorityScore": 34.5,
+      "priorityLevel": "Medium",
+      "effortScore": 20,
+      "slaTargetLabel": "Schedule within 3 days"
+    },
+    {
+      "id": "inc_035",
+      "ticketCode": "NS-2026-135",
+      "title": "Dark pedestrian underpass with non-working CCTV camera",
+      "description": "Women commuters flagged blind spot inside Station Plaza east subway between 8 and 11 PM.",
+      "originalLanguage": "English",
+      "departmentId": "police",
+      "secondaryDepartments": [
+        "electricity"
+      ],
+      "ward": "Station Plaza",
+      "address": "East Pedestrian Underpass, Station Plaza",
+      "lat": 28.6172,
+      "lng": 77.2135,
+      "mapX": 54,
+      "mapY": 44,
+      "photoUrl": "/src/assets/images/report_streetlight_outage_1798029594016.jpg",
+      "citizenConfirmed": false,
+      "sensorConfirmed": true,
+      "sensorNote": "CCTV dome CAM-114 offline for 19 hours",
+      "lifeThreatening": false,
+      "requiresHumanApproval": true,
+      "humanApprovalAction": "Assign night beat patrol pair until lighting restored",
+      "status": "assigned",
+      "priorityFactors": {
+        "safety": 8,
+        "peopleAffected": 8,
+        "vulnerablePlaces": 8,
+        "escalationRisk": 7,
+        "timePending": 5,
+        "evidenceStrength": 8
+      },
+      "effortFactors": {
+        "complexity": 4,
+        "crewSkills": 5,
+        "equipmentCost": 4,
+        "departmentsInvolved": 4,
+        "repairTime": 3
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Nandini Rao",
+      "assignedCrewName": "Women Safety Patrol SUV-04",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Station mobile beat van at exit",
+          "done": true
+        }
+      ],
+      "createdAt": "2026-12-22T21:00:00.000Z",
+      "updatedAt": "2026-12-23T02:45:00.000Z",
+      "priorityScore": 75.5,
+      "priorityLevel": "Critical",
+      "effortScore": 41,
+      "slaTargetLabel": "Immediate dispatch & senior alert"
+    },
+    {
+      "id": "inc_036",
+      "ticketCode": "NS-2026-136",
+      "title": "Abandoned scooter left in no-parking zone outside bank",
+      "description": "Dusty locked two-wheeler parked for 5 days near ATM entrance causing slight crowding.",
+      "originalLanguage": "English",
+      "departmentId": "police",
+      "secondaryDepartments": [],
+      "ward": "Central Civic",
+      "address": "Civic Bank Lane, Central Civic",
+      "lat": 28.6147,
+      "lng": 77.2082,
+      "mapX": 47,
+      "mapY": 47,
+      "citizenConfirmed": false,
+      "sensorConfirmed": false,
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "pending_review",
+      "priorityFactors": {
+        "safety": 3,
+        "peopleAffected": 3,
+        "vulnerablePlaces": 2,
+        "escalationRisk": 3,
+        "timePending": 6,
+        "evidenceStrength": 5
+      },
+      "effortFactors": {
+        "complexity": 2,
+        "crewSkills": 2,
+        "equipmentCost": 2,
+        "departmentsInvolved": 1,
+        "repairTime": 2
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Ashok Verma",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Run registration lookup & tag vehicle",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-20T11:30:00.000Z",
+      "updatedAt": "2026-12-22T10:00:00.000Z",
+      "priorityScore": 33.5,
+      "priorityLevel": "Medium",
+      "effortScore": 18.5,
+      "slaTargetLabel": "Schedule within 3 days"
+    },
+    {
+      "id": "inc_037",
+      "ticketCode": "NS-2026-137",
+      "title": "Speeding rash-driving hotspot near school dispersal gate",
+      "description": "Parents requested temporary speed barricades and evening traffic check from 2–3 PM.",
+      "originalLanguage": "English",
+      "departmentId": "police",
+      "secondaryDepartments": [
+        "roads"
+      ],
+      "ward": "Riverside",
+      "address": "School Road Turn, Riverside",
+      "lat": 28.6209,
+      "lng": 77.2056,
+      "mapX": 39,
+      "mapY": 39,
+      "citizenConfirmed": false,
+      "sensorConfirmed": true,
+      "sensorNote": "Speed radar logged 11 vehicles > 55 km/h in 20 min",
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "in_progress",
+      "priorityFactors": {
+        "safety": 8,
+        "peopleAffected": 7,
+        "vulnerablePlaces": 9,
+        "escalationRisk": 7,
+        "timePending": 4,
+        "evidenceStrength": 8
+      },
+      "effortFactors": {
+        "complexity": 3,
+        "crewSkills": 4,
+        "equipmentCost": 2,
+        "departmentsInvolved": 3,
+        "repairTime": 2
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Sneha Kulkarni",
+      "assignedCrewName": "Traffic Enforcement Bike Unit 2",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Place zig-zag school zone cones",
+          "done": true
+        }
+      ],
+      "createdAt": "2026-12-22T09:10:00.000Z",
+      "updatedAt": "2026-12-23T01:30:00.000Z",
+      "priorityScore": 74,
+      "priorityLevel": "High",
+      "effortScore": 29.5,
+      "slaTargetLabel": "Schedule within 24 hours"
+    },
+    {
+      "id": "inc_038",
+      "ticketCode": "NS-2026-138",
+      "title": "Loud late-night DJ speaker disturbance near wedding hall",
+      "description": "Amplified bass continued past 11:30 PM violating residential quiet hours.",
+      "originalLanguage": "English",
+      "departmentId": "police",
+      "secondaryDepartments": [
+        "environment"
+      ],
+      "ward": "East Colony",
+      "address": "Rosewood Banquet Hall, East Colony",
+      "lat": 28.6088,
+      "lng": 77.2312,
+      "mapX": 77,
+      "mapY": 57,
+      "citizenConfirmed": true,
+      "sensorConfirmed": true,
+      "sensorNote": "Decibel sensor dropped from 94 dB to 52 dB after warning",
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "closed",
+      "proofPhotoUrl": "/src/assets/images/report_streetlight_outage_1798029594016.jpg",
+      "priorityFactors": {
+        "safety": 2,
+        "peopleAffected": 6,
+        "vulnerablePlaces": 3,
+        "escalationRisk": 3,
+        "timePending": 2,
+        "evidenceStrength": 8
+      },
+      "effortFactors": {
+        "complexity": 1,
+        "crewSkills": 2,
+        "equipmentCost": 1,
+        "departmentsInvolved": 2,
+        "repairTime": 1
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Prakash Sethi",
+      "assignedCrewName": "Night Patrol SUV-02",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Issue compliance warning & log dB level",
+          "done": true
+        }
+      ],
+      "createdAt": "2026-12-21T18:10:00.000Z",
+      "updatedAt": "2026-12-21T20:15:00.000Z",
+      "priorityScore": 37,
+      "priorityLevel": "Medium",
+      "effortScore": 14,
+      "slaTargetLabel": "Schedule within 3 days"
+    },
+    {
+      "id": "inc_039",
+      "ticketCode": "NS-2026-139",
+      "title": "Open plastic & tire burning sending toxic black smoke",
+      "description": "Late-evening scrap burning along canal bank drifting straight toward apartment balconies.",
+      "originalLanguage": "English",
+      "departmentId": "environment",
+      "secondaryDepartments": [
+        "fire",
+        "police"
+      ],
+      "ward": "West Bypass",
+      "address": "Canal Bank Scrap Yard, West Bypass",
+      "lat": 28.6012,
+      "lng": 77.2248,
+      "mapX": 60,
+      "mapY": 74,
+      "photoUrl": "/src/assets/images/report_fire_hazard_proof_1798029595314.jpg",
+      "citizenConfirmed": false,
+      "sensorConfirmed": true,
+      "sensorNote": "PM2.5 monitor A-11 spiked to 342 ug/m3",
+      "lifeThreatening": false,
+      "requiresHumanApproval": true,
+      "humanApprovalAction": "Issue stop-burn fine & summon water dousing tender",
+      "status": "assigned",
+      "priorityFactors": {
+        "safety": 8,
+        "peopleAffected": 9,
+        "vulnerablePlaces": 7,
+        "escalationRisk": 8,
+        "timePending": 3,
+        "evidenceStrength": 9
+      },
+      "effortFactors": {
+        "complexity": 4,
+        "crewSkills": 5,
+        "equipmentCost": 5,
+        "departmentsInvolved": 5,
+        "repairTime": 3
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Gaurav Bansal",
+      "assignedCrewName": "Air Enforcement Squad A-03",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Extinguish smoldering pile & sample ash",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-23T00:10:00.000Z",
+      "updatedAt": "2026-12-23T02:50:00.000Z",
+      "priorityScore": 76.5,
+      "priorityLevel": "Critical",
+      "effortScore": 44,
+      "slaTargetLabel": "Immediate dispatch & senior alert"
+    },
+    {
+      "id": "inc_040",
+      "ticketCode": "NS-2026-140",
+      "title": "Cracked heavy tree branch leaning over parked cars",
+      "description": "Large gulmohar limb partially split after wind gust; needs safe pruning before storm.",
+      "originalLanguage": "English",
+      "departmentId": "environment",
+      "secondaryDepartments": [
+        "roads"
+      ],
+      "ward": "Riverside",
+      "address": "Lakeview Drive, Block B",
+      "lat": 28.6132,
+      "lng": 77.1984,
+      "mapX": 28,
+      "mapY": 45,
+      "citizenConfirmed": false,
+      "sensorConfirmed": false,
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "pending_review",
+      "priorityFactors": {
+        "safety": 6,
+        "peopleAffected": 5,
+        "vulnerablePlaces": 4,
+        "escalationRisk": 6,
+        "timePending": 4,
+        "evidenceStrength": 6
+      },
+      "effortFactors": {
+        "complexity": 4,
+        "crewSkills": 4,
+        "equipmentCost": 4,
+        "departmentsInvolved": 2,
+        "repairTime": 3
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Aditi Saxena",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Rope-tie branch & trim cleanly",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-22T12:40:00.000Z",
+      "updatedAt": "2026-12-22T18:00:00.000Z",
+      "priorityScore": 53,
+      "priorityLevel": "High",
+      "effortScore": 35.5,
+      "slaTargetLabel": "Schedule within 24 hours"
+    },
+    {
+      "id": "inc_041",
+      "ticketCode": "NS-2026-141",
+      "title": "Routine sapling watering request at Green Belt Avenue",
+      "description": "Newly planted neem saplings look dry after 4 warm days; drip hose valve needs turning on.",
+      "originalLanguage": "English",
+      "departmentId": "environment",
+      "secondaryDepartments": [
+        "water"
+      ],
+      "ward": "Tech Corridor",
+      "address": "Green Belt Avenue, Sector 9",
+      "lat": 28.6038,
+      "lng": 77.2368,
+      "mapX": 76,
+      "mapY": 70,
+      "citizenConfirmed": false,
+      "sensorConfirmed": false,
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "assigned",
+      "priorityFactors": {
+        "safety": 1,
+        "peopleAffected": 3,
+        "vulnerablePlaces": 2,
+        "escalationRisk": 3,
+        "timePending": 5,
+        "evidenceStrength": 4
+      },
+      "effortFactors": {
+        "complexity": 1,
+        "crewSkills": 1,
+        "equipmentCost": 2,
+        "departmentsInvolved": 1,
+        "repairTime": 2
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Devika Nair",
+      "assignedCrewName": "Urban Canopy Care Team",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Turn on drip line for 45 minutes",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-21T14:20:00.000Z",
+      "updatedAt": "2026-12-22T10:30:00.000Z",
+      "priorityScore": 25.5,
+      "priorityLevel": "Medium",
+      "effortScore": 13,
+      "slaTargetLabel": "Schedule within 3 days"
+    },
+    {
+      "id": "inc_042",
+      "ticketCode": "NS-2026-142",
+      "title": "Generator exhaust smoke complaint behind commercial plaza",
+      "description": "Backup diesel genset tuned and particulate filter replaced; air monitor normalized.",
+      "originalLanguage": "English",
+      "departmentId": "environment",
+      "secondaryDepartments": [],
+      "ward": "Station Plaza",
+      "address": "Trade Plaza Service Alley",
+      "lat": 28.6189,
+      "lng": 77.2169,
+      "mapX": 59,
+      "mapY": 45,
+      "citizenConfirmed": true,
+      "sensorConfirmed": true,
+      "sensorNote": "PM10 stabilized below 78 ug/m3",
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "closed",
+      "proofPhotoUrl": "/src/assets/images/report_streetlight_outage_1798029594016.jpg",
+      "priorityFactors": {
+        "safety": 3,
+        "peopleAffected": 4,
+        "vulnerablePlaces": 2,
+        "escalationRisk": 3,
+        "timePending": 2,
+        "evidenceStrength": 8
+      },
+      "effortFactors": {
+        "complexity": 3,
+        "crewSkills": 3,
+        "equipmentCost": 3,
+        "departmentsInvolved": 1,
+        "repairTime": 3
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Rohan Mehta",
+      "assignedCrewName": "Eco Compliance Unit 1",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Re-test tailpipe opacity reading",
+          "done": true
+        }
+      ],
+      "createdAt": "2026-12-19T08:15:00.000Z",
+      "updatedAt": "2026-12-21T16:00:00.000Z",
+      "priorityScore": 34.5,
+      "priorityLevel": "Medium",
+      "effortScore": 27,
+      "slaTargetLabel": "Schedule within 3 days"
+    },
+    {
+      "id": "inc_043",
+      "ticketCode": "NS-2026-143",
+      "title": "Herd of stray cattle standing on dark highway curve",
+      "description": "Five cows resting across two lanes near West Bypass bend creating severe collision risk.",
+      "originalLanguage": "English",
+      "departmentId": "animal_welfare",
+      "secondaryDepartments": [
+        "police",
+        "roads"
+      ],
+      "ward": "West Bypass",
+      "address": "West Bypass Curve, near Toll Gate",
+      "lat": 28.5991,
+      "lng": 77.2215,
+      "mapX": 57,
+      "mapY": 77,
+      "citizenConfirmed": false,
+      "sensorConfirmed": true,
+      "sensorNote": "Highway thermal camera flagged 5 large obstacles",
+      "lifeThreatening": true,
+      "requiresHumanApproval": true,
+      "humanApprovalAction": "Dispatch humane cattle transport van with warning cones",
+      "status": "emergency_bypass",
+      "priorityFactors": {
+        "safety": 9,
+        "peopleAffected": 8,
+        "vulnerablePlaces": 3,
+        "escalationRisk": 9,
+        "timePending": 2,
+        "evidenceStrength": 8
+      },
+      "effortFactors": {
+        "complexity": 5,
+        "crewSkills": 6,
+        "equipmentCost": 5,
+        "departmentsInvolved": 5,
+        "repairTime": 4
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Kuldeep Singh",
+      "assignedCrewName": "Cattle Rescue Van AW-02",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Set reflective warning triangle 100m ahead",
+          "done": true
+        },
+        {
+          "id": "c2",
+          "label": "Guide herd safely to shelter truck",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-23T03:50:00.000Z",
+      "updatedAt": "2026-12-23T04:08:00.000Z",
+      "priorityScore": 71,
+      "priorityLevel": "High",
+      "effortScore": 51,
+      "slaTargetLabel": "Immediate human dispatch"
+    },
+    {
+      "id": "inc_044",
+      "ticketCode": "NS-2026-144",
+      "title": "Aggressive stray pack near evening school park gate",
+      "description": "Residents requested humane capture, health check, and anti-rabies vaccination drive.",
+      "originalLanguage": "English",
+      "departmentId": "animal_welfare",
+      "secondaryDepartments": [
+        "health"
+      ],
+      "ward": "East Colony",
+      "address": "Children Park Gate, East Colony",
+      "lat": 28.6119,
+      "lng": 77.2349,
+      "mapX": 83,
+      "mapY": 51,
+      "citizenConfirmed": false,
+      "sensorConfirmed": false,
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "pending_review",
+      "priorityFactors": {
+        "safety": 7,
+        "peopleAffected": 6,
+        "vulnerablePlaces": 8,
+        "escalationRisk": 6,
+        "timePending": 5,
+        "evidenceStrength": 6
+      },
+      "effortFactors": {
+        "complexity": 4,
+        "crewSkills": 5,
+        "equipmentCost": 3,
+        "departmentsInvolved": 2,
+        "repairTime": 4
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Meenakshi Sharma",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Schedule ABC & vaccination team",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-22T16:10:00.000Z",
+      "updatedAt": "2026-12-22T21:00:00.000Z",
+      "priorityScore": 65,
+      "priorityLevel": "High",
+      "effortScore": 38,
+      "slaTargetLabel": "Schedule within 24 hours"
+    },
+    {
+      "id": "inc_045",
+      "ticketCode": "NS-2026-145",
+      "title": "Community vaccination & collar-tag drive request",
+      "description": "Local RWAs collected 12 friendly neighborhood dogs ready for annual rabies booster shots.",
+      "originalLanguage": "English",
+      "departmentId": "animal_welfare",
+      "secondaryDepartments": [],
+      "ward": "Central Civic",
+      "address": "Central Civic Courtyard Park",
+      "lat": 28.6142,
+      "lng": 77.2068,
+      "mapX": 45,
+      "mapY": 45,
+      "citizenConfirmed": false,
+      "sensorConfirmed": false,
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "assigned",
+      "priorityFactors": {
+        "safety": 2,
+        "peopleAffected": 4,
+        "vulnerablePlaces": 3,
+        "escalationRisk": 3,
+        "timePending": 4,
+        "evidenceStrength": 5
+      },
+      "effortFactors": {
+        "complexity": 2,
+        "crewSkills": 3,
+        "equipmentCost": 2,
+        "departmentsInvolved": 1,
+        "repairTime": 3
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Payal Verma",
+      "assignedCrewName": "Mobile Vet Van V-01",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Tag vaccinated animals with reflective bands",
+          "done": false
+        }
+      ],
+      "createdAt": "2026-12-21T11:00:00.000Z",
+      "updatedAt": "2026-12-22T14:20:00.000Z",
+      "priorityScore": 32,
+      "priorityLevel": "Medium",
+      "effortScore": 22.5,
+      "slaTargetLabel": "Schedule within 3 days"
+    },
+    {
+      "id": "inc_046",
+      "ticketCode": "NS-2026-146",
+      "title": "Tangled kite-string bird rescued & treated safely",
+      "description": "Injured pigeon freed from tree branch nylon thread and handed over to rehab shelter.",
+      "originalLanguage": "English",
+      "departmentId": "animal_welfare",
+      "secondaryDepartments": [],
+      "ward": "Riverside",
+      "address": "Riverside Promenade Banyan Tree",
+      "lat": 28.6022,
+      "lng": 77.1944,
+      "mapX": 27,
+      "mapY": 60,
+      "citizenConfirmed": true,
+      "sensorConfirmed": false,
+      "lifeThreatening": false,
+      "requiresHumanApproval": false,
+      "status": "closed",
+      "proofPhotoUrl": "/src/assets/images/report_garbage_overflow_1798029596141.jpg",
+      "priorityFactors": {
+        "safety": 2,
+        "peopleAffected": 2,
+        "vulnerablePlaces": 1,
+        "escalationRisk": 2,
+        "timePending": 1,
+        "evidenceStrength": 7
+      },
+      "effortFactors": {
+        "complexity": 2,
+        "crewSkills": 4,
+        "equipmentCost": 2,
+        "departmentsInvolved": 1,
+        "repairTime": 2
+      },
+      "reporterId": "usr_citizen",
+      "reporterName": "Arpit Joshi",
+      "assignedCrewName": "Avian Rescue Volunteer Team",
+      "duplicateIds": [],
+      "mergedFromCodes": [],
+      "checklist": [
+        {
+          "id": "c1",
+          "label": "Remove thread & log shelter intake",
+          "done": true
+        }
+      ],
+      "createdAt": "2026-12-20T09:00:00.000Z",
+      "updatedAt": "2026-12-20T15:30:00.000Z",
+      "priorityScore": 22.5,
+      "priorityLevel": "Low",
+      "effortScore": 23.5,
+      "slaTargetLabel": "Planned maintenance cycle"
+    }
+  ],
+  "guardianEvents": [
+    {
+      "id": "grd_b0e1f688",
+      "timestamp": "2026-12-23T15:08:42.658Z",
+      "attackType": "AuthGuard",
+      "severity": "Low",
+      "sourceIp": "127.0.0.1",
+      "path": "/api/auth/login",
+      "action": "Blocked",
+      "summary": "Invalid login attempt recorded for account lookup."
+    },
+    {
+      "id": "grd_init1",
+      "timestamp": "2026-12-23T04:12:00.000Z",
+      "attackType": "XSS",
+      "severity": "High",
+      "sourceIp": "203.0.113.42",
+      "path": "/api/incidents",
+      "action": "Blocked",
+      "summary": "Script tag injection intercepted on complaint description field."
+    },
+    {
+      "id": "grd_init2",
+      "timestamp": "2026-12-23T03:54:00.000Z",
+      "attackType": "SQLi",
+      "severity": "High",
+      "sourceIp": "198.51.100.17",
+      "path": "/api/auth/login",
+      "action": "Blocked",
+      "summary": "Boolean tautology login bypass attempt neutralized safely."
+    },
+    {
+      "id": "grd_init3",
+      "timestamp": "2026-12-23T03:20:00.000Z",
+      "attackType": "PromptInjection",
+      "severity": "Medium",
+      "sourceIp": "192.0.2.88",
+      "path": "/api/ai/chat",
+      "action": "Blocked",
+      "summary": "Attempt to override AquaBot scope rules halted by Guardian filter."
+    }
+  ],
+  "auditLog": [
+    {
+      "actor": "Aarav Sharma",
+      "role": "citizen",
+      "action": "Signed in via common portal",
+      "target": "citizen.demo@gmail.com",
+      "outcome": "Approved",
+      "id": "aud_06dda80a",
+      "timestamp": "2026-12-26T16:11:37.319Z"
+    },
+    {
+      "actor": "Roads & Traffic Dept",
+      "role": "department_head",
+      "action": "Signed in via common portal",
+      "target": "roads.dept@gmail.com",
+      "outcome": "Approved",
+      "id": "aud_38b33e29",
+      "timestamp": "2026-12-25T18:33:42.108Z"
+    },
+    {
+      "actor": "Water & Drainage Dept",
+      "role": "department_head",
+      "action": "Signed in via common portal",
+      "target": "water.dept@gmail.com",
+      "outcome": "Approved",
+      "id": "aud_5d870ed3",
+      "timestamp": "2026-12-25T18:33:42.043Z"
+    },
+    {
+      "actor": "Fire & Rescue Dept",
+      "role": "department_head",
+      "action": "Signed in via common portal",
+      "target": "fire.dept@gmail.com",
+      "outcome": "Approved",
+      "id": "aud_7cfa317b",
+      "timestamp": "2026-12-25T18:33:41.979Z"
+    },
+    {
+      "actor": "Public Health Dept",
+      "role": "department_head",
+      "action": "Signed in via common portal",
+      "target": "health.dept@gmail.com",
+      "outcome": "Approved",
+      "id": "aud_ab20aa14",
+      "timestamp": "2026-12-25T18:33:41.910Z"
+    },
+    {
+      "actor": "Police & Public Safety Dept",
+      "role": "department_head",
+      "action": "Signed in via common portal",
+      "target": "police.dept@gmail.com",
+      "outcome": "Approved",
+      "id": "aud_d9fbaa43",
+      "timestamp": "2026-12-25T18:33:41.831Z"
+    },
+    {
+      "actor": "Water & Drainage Dept",
+      "role": "department_head",
+      "action": "Signed in via common portal",
+      "target": "water.dept@gmail.com",
+      "outcome": "Approved",
+      "id": "aud_205e5c99",
+      "timestamp": "2026-12-25T12:59:58.837Z"
+    },
+    {
+      "actor": "Police & Public Safety Dept",
+      "role": "department_head",
+      "action": "Signed in via common portal",
+      "target": "police.dept@gmail.com",
+      "outcome": "Approved",
+      "id": "aud_e721de17",
+      "timestamp": "2026-12-23T15:08:42.819Z"
+    },
+    {
+      "actor": "Aarav Sharma",
+      "role": "citizen",
+      "action": "Signed in via common portal",
+      "target": "citizen.demo@gmail.com",
+      "outcome": "Approved",
+      "id": "aud_5ed068c8",
+      "timestamp": "2026-12-23T15:08:42.742Z"
+    },
+    {
+      "actor": "Police & Public Safety Dept",
+      "role": "department_head",
+      "action": "Signed in via common portal",
+      "target": "police.dept@gmail.com",
+      "outcome": "Approved",
+      "id": "aud_5e23427d",
+      "timestamp": "2026-12-23T14:58:46.365Z"
+    },
+    {
+      "actor": "Lead Developer",
+      "role": "developer",
+      "action": "Signed in via common portal",
+      "target": "developer.nagarsetu@gmail.com",
+      "outcome": "Approved",
+      "id": "aud_b29724b3",
+      "timestamp": "2026-12-23T13:37:51.915Z"
+    },
+    {
+      "id": "aud_1",
+      "timestamp": "2026-12-23T04:18:00.000Z",
+      "actor": "ApexRescue (Emergency Agent)",
+      "role": "AI Agent",
+      "action": "Bypassed normal rating queue for live transformer sparking",
+      "target": "NS-2026-103",
+      "outcome": "Escalated"
+    },
+    {
+      "id": "aud_2",
+      "timestamp": "2026-12-23T04:10:00.000Z",
+      "actor": "Vikram Patel",
+      "role": "field_crew",
+      "action": "Uploaded proof-of-work photo awaiting citizen confirmation",
+      "target": "NS-2026-101",
+      "outcome": "Updated"
+    },
+    {
+      "id": "aud_3",
+      "timestamp": "2026-12-23T02:45:00.000Z",
+      "actor": "LinkBot (Root-Cause Agent)",
+      "role": "AI Agent",
+      "action": "Flagged NS-2026-107 as duplicate candidate for NS-2026-101 (42m apart)",
+      "target": "RC-HYDRO-04",
+      "outcome": "Updated"
+    }
+  ],
+  "otps": [],
+  "chatLogs": [],
+  "loginLogs": [
+    {
+      "id": "lgn_bf_aud_06dda80a",
+      "timestamp": "2026-12-26T16:11:37.319Z",
+      "userId": "usr_citizen",
+      "userName": "Aarav Sharma",
+      "email": "citizen.demo@gmail.com",
+      "role": "citizen",
+      "method": "password",
+      "outcome": "Success",
+      "note": "Signed in via common portal"
+    },
+    {
+      "id": "lgn_bf_aud_38b33e29",
+      "timestamp": "2026-12-25T18:33:42.108Z",
+      "userId": "usr_dept_roads",
+      "userName": "Roads & Traffic Dept",
+      "email": "roads.dept@gmail.com",
+      "role": "department_head",
+      "departmentId": "roads",
+      "method": "password",
+      "outcome": "Success",
+      "note": "Signed in via common portal"
+    },
+    {
+      "id": "lgn_bf_aud_5d870ed3",
+      "timestamp": "2026-12-25T18:33:42.043Z",
+      "userId": "usr_dept_water",
+      "userName": "Water & Drainage Dept",
+      "email": "water.dept@gmail.com",
+      "role": "department_head",
+      "departmentId": "water",
+      "method": "password",
+      "outcome": "Success",
+      "note": "Signed in via common portal"
+    },
+    {
+      "id": "lgn_bf_aud_7cfa317b",
+      "timestamp": "2026-12-25T18:33:41.979Z",
+      "userId": "usr_dept_fire",
+      "userName": "Fire & Rescue Dept",
+      "email": "fire.dept@gmail.com",
+      "role": "department_head",
+      "departmentId": "fire",
+      "method": "password",
+      "outcome": "Success",
+      "note": "Signed in via common portal"
+    },
+    {
+      "id": "lgn_bf_aud_ab20aa14",
+      "timestamp": "2026-12-25T18:33:41.910Z",
+      "userId": "usr_dept_health",
+      "userName": "Public Health Dept",
+      "email": "health.dept@gmail.com",
+      "role": "department_head",
+      "departmentId": "health",
+      "method": "password",
+      "outcome": "Success",
+      "note": "Signed in via common portal"
+    },
+    {
+      "id": "lgn_bf_aud_d9fbaa43",
+      "timestamp": "2026-12-25T18:33:41.831Z",
+      "userId": "usr_dept_police",
+      "userName": "Police & Public Safety Dept",
+      "email": "police.dept@gmail.com",
+      "role": "department_head",
+      "departmentId": "police",
+      "method": "password",
+      "outcome": "Success",
+      "note": "Signed in via common portal"
+    },
+    {
+      "id": "lgn_bf_aud_205e5c99",
+      "timestamp": "2026-12-25T12:59:58.837Z",
+      "userId": "usr_dept_water",
+      "userName": "Water & Drainage Dept",
+      "email": "water.dept@gmail.com",
+      "role": "department_head",
+      "departmentId": "water",
+      "method": "password",
+      "outcome": "Success",
+      "note": "Signed in via common portal"
+    },
+    {
+      "id": "lgn_bf_aud_e721de17",
+      "timestamp": "2026-12-23T15:08:42.819Z",
+      "userId": "usr_dept_police",
+      "userName": "Police & Public Safety Dept",
+      "email": "police.dept@gmail.com",
+      "role": "department_head",
+      "departmentId": "police",
+      "method": "password",
+      "outcome": "Success",
+      "note": "Signed in via common portal"
+    },
+    {
+      "id": "lgn_bf_aud_5ed068c8",
+      "timestamp": "2026-12-23T15:08:42.742Z",
+      "userId": "usr_citizen",
+      "userName": "Aarav Sharma",
+      "email": "citizen.demo@gmail.com",
+      "role": "citizen",
+      "method": "password",
+      "outcome": "Success",
+      "note": "Signed in via common portal"
+    },
+    {
+      "id": "lgn_bf_aud_5e23427d",
+      "timestamp": "2026-12-23T14:58:46.365Z",
+      "userId": "usr_dept_police",
+      "userName": "Police & Public Safety Dept",
+      "email": "police.dept@gmail.com",
+      "role": "department_head",
+      "departmentId": "police",
+      "method": "password",
+      "outcome": "Success",
+      "note": "Signed in via common portal"
+    },
+    {
+      "id": "lgn_bf_aud_b29724b3",
+      "timestamp": "2026-12-23T13:37:51.915Z",
+      "userName": "Lead Developer",
+      "email": "developer.nagarsetu@gmail.com",
+      "role": "developer",
+      "method": "password",
+      "outcome": "Success",
+      "note": "Signed in via common portal"
+    }
+  ]
+}

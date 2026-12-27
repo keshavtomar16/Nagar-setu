@@ -1,0 +1,6 @@
+{
+  "name": "NagarSetu",
+  "description": "One City, One Platform, Every Problem. Multi-agent civic operations platform connecting citizens with nine city departments using NLP intake, priority and effort scoring, 3D fleet shortage visualization, live fire dispatch mapping, proof-based closure, and Guardian cybersecurity protection.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

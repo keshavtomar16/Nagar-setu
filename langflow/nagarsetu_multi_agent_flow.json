@@ -1,0 +1,88 @@
+{
+  "name": "NagarSetu Multi-Agent Civic & Emergency Workflow",
+  "description": "Importable Langflow orchestration blueprint connecting SetuGuide (IBM Granite LLM), IntakeBot (NLP), BM25 RAG Retriever, 9 Department Robots, and Human-Approval Guardrails.",
+  "version": "1.0.0",
+  "nodes": [
+    {
+      "id": "chat_input",
+      "type": "ChatInput",
+      "data": { "label": "Citizen / Department Query", "fields": ["agentId", "message", "departmentId"] }
+    },
+    {
+      "id": "rbac_guard",
+      "type": "CustomComponent",
+      "data": {
+        "label": "Department Isolation & Guardian Guard",
+        "rules": [
+          "Verify authenticated role & departmentId",
+          "Block cross-department complaint access",
+          "Restrict Police watchlist exclusively to PoliceBot / Police Dept / Admin"
+        ]
+      }
+    },
+    {
+      "id": "rag_retriever",
+      "type": "CustomComponent",
+      "data": {
+        "label": "NagarSetu Scoped BM25 RAG Retriever",
+        "sources": ["agentKnowledge.ts", "incidents", "fleet_analytics", "GOVT_HELPLINES", "policeWatchlist (police only)"],
+        "topK": 7
+      }
+    },
+    {
+      "id": "setuguide_granite",
+      "type": "IBMGraniteLLM",
+      "data": {
+        "label": "SetuGuide Command Agent (IBM Granite)",
+        "modelEnv": "IBM_GRANITE_MODEL_ID",
+        "defaultModel": "ibm/granite-3-8b-instruct",
+        "apiKeyEnv": "IBM_GRANITE_API_KEY",
+        "fallbackEngine": "gemini-3.5-flash-lite"
+      }
+    },
+    {
+      "id": "agent_router",
+      "type": "ConditionalRouter",
+      "data": {
+        "label": "Department & Specialist Robot Router",
+        "routes": [
+          "site_guide -> SetuGuide (IBM Granite)",
+          "citizen_intake -> IntakeBot (NLP + Priority/Effort Scoring)",
+          "water -> AquaBot",
+          "roads -> Roady",
+          "electricity -> VoltBot",
+          "sanitation -> CleanBot",
+          "fire -> FireBot (Emergency + Hydrant Map)",
+          "health -> MedBot",
+          "police -> PoliceBot (Restricted Watchlist)",
+          "environment -> EcoBot",
+          "animal_welfare -> PawBot"
+        ]
+      }
+    },
+    {
+      "id": "human_approval_gate",
+      "type": "ConditionalRouter",
+      "data": {
+        "label": "Human Approval & Proof-of-Closure Gate",
+        "rules": [
+          "Life-threatening cases bypass score straight to human operator",
+          "Ticket close requires photo proof AND citizen or IoT sensor confirmation"
+        ]
+      }
+    },
+    {
+      "id": "chat_output",
+      "type": "ChatOutput",
+      "data": { "label": "Grounded JSON Response + RAG Sources" }
+    }
+  ],
+  "edges": [
+    { "source": "chat_input", "target": "rbac_guard" },
+    { "source": "rbac_guard", "target": "rag_retriever" },
+    { "source": "rag_retriever", "target": "agent_router" },
+    { "source": "agent_router", "target": "setuguide_granite" },
+    { "source": "setuguide_granite", "target": "human_approval_gate" },
+    { "source": "human_approval_gate", "target": "chat_output" }
+  ]
+}

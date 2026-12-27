@@ -1,0 +1,322 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated NagarSetu user profile with server-enforced role and department assignment.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "fullName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 180
+        },
+        "role": {
+          "type": "string",
+          "enum": ["citizen", "field_crew", "department_officer", "department_head", "city_commissioner", "admin", "developer"]
+        },
+        "departmentId": {
+          "type": "string",
+          "enum": ["none", "water", "roads", "electricity", "sanitation", "health", "fire", "police", "environment", "animal_welfare"]
+        },
+        "authProvider": {
+          "type": "string",
+          "enum": ["google", "demo_seed"]
+        },
+        "emailVerified": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "fullName", "email", "role", "departmentId", "authProvider", "emailVerified", "createdAt", "updatedAt"]
+    },
+    "AdminRecord": {
+      "title": "AdminRecord",
+      "description": "Trusted admin allowlist document granting elevated NagarSetu oversight.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 180
+        },
+        "role": {
+          "type": "string",
+          "enum": ["admin", "developer", "city_commissioner"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "email", "role", "createdAt"]
+    },
+    "Incident": {
+      "title": "Incident",
+      "description": "Civic complaint or emergency dispatch scoped strictly to its reporter and owning department.",
+      "type": "object",
+      "properties": {
+        "ticketCode": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 40,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160
+        },
+        "description": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 2000
+        },
+        "departmentId": {
+          "type": "string",
+          "enum": ["water", "roads", "electricity", "sanitation", "health", "fire", "police", "environment", "animal_welfare"]
+        },
+        "zone": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "address": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "lat": {
+          "type": "number"
+        },
+        "lng": {
+          "type": "number"
+        },
+        "priorityScore": {
+          "type": "number"
+        },
+        "effortScore": {
+          "type": "number"
+        },
+        "priorityLevel": {
+          "type": "string",
+          "enum": ["Critical", "High", "Medium", "Low"]
+        },
+        "status": {
+          "type": "string",
+          "enum": ["reported", "triaged", "assigned", "in_progress", "awaiting_verification", "closed", "reopened", "emergency_bypass"]
+        },
+        "lifeThreatening": {
+          "type": "boolean"
+        },
+        "citizenConfirmed": {
+          "type": "boolean"
+        },
+        "sensorConfirmed": {
+          "type": "boolean"
+        },
+        "hasPhotoProof": {
+          "type": "boolean"
+        },
+        "reporterId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "reporterName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["ticketCode", "title", "description", "departmentId", "zone", "address", "lat", "lng", "priorityScore", "effortScore", "priorityLevel", "status", "lifeThreatening", "citizenConfirmed", "sensorConfirmed", "hasPhotoProof", "reporterId", "reporterName", "createdAt", "updatedAt"]
+    },
+    "PoliceWatchlistRecord": {
+      "title": "PoliceWatchlistRecord",
+      "description": "Fictional demo watchlist entry restricted exclusively to Police & Public Safety and Admins.",
+      "type": "object",
+      "properties": {
+        "caseCode": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 40,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "aliasName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 120
+        },
+        "offenseCategory": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 140
+        },
+        "riskLevel": {
+          "type": "string",
+          "enum": ["High", "Medium", "Low"]
+        },
+        "status": {
+          "type": "string",
+          "enum": ["Wanted", "Under Watch", "Detained"]
+        },
+        "lastSeenZone": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "assignedUnit": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["caseCode", "aliasName", "offenseCategory", "riskLevel", "status", "lastSeenZone", "assignedUnit", "notes", "createdAt"]
+    },
+    "AiConversation": {
+      "title": "AiConversation",
+      "description": "Private conversation log between an authenticated user and an AI agent robot.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "agentId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "userMessage": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        },
+        "agentReply": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2500
+        },
+        "engine": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "outOfScope": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["ownerId", "agentId", "userMessage", "agentReply", "engine", "outOfScope", "createdAt"]
+    },
+    "AuditLog": {
+      "title": "AuditLog",
+      "description": "Append-only governance and security audit log entry.",
+      "type": "object",
+      "properties": {
+        "actorId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "action": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "target": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "outcome": {
+          "type": "string",
+          "enum": ["Approved", "Blocked", "Updated", "Merged", "Closed", "Escalated"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["actorId", "role", "action", "target", "outcome", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "User profiles containing PII (email) and trusted role/department assignment."
+    },
+    "/admins/{userId}": {
+      "schema": { "$ref": "#/entities/AdminRecord" },
+      "description": "Privileged admin allowlist collection."
+    },
+    "/incidents/{incidentId}": {
+      "schema": { "$ref": "#/entities/Incident" },
+      "description": "Civic complaints and emergency incidents isolated per citizen owner and per owning department."
+    },
+    "/policeWatchlist/{recordId}": {
+      "schema": { "$ref": "#/entities/PoliceWatchlistRecord" },
+      "description": "Fictional demo suspect watchlist strictly accessible to Police department and Admins."
+    },
+    "/aiConversations/{conversationId}": {
+      "schema": { "$ref": "#/entities/AiConversation" },
+      "description": "Private user-to-agent conversation history."
+    },
+    "/auditLogs/{logId}": {
+      "schema": { "$ref": "#/entities/AuditLog" },
+      "description": "Append-only security and governance audit trail."
+    }
+  }
+}
